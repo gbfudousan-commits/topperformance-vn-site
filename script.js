@@ -37,9 +37,6 @@ function applyTheme(theme) {
         metaTheme.setAttribute('content', theme === 'dark' ? '#0f172a' : '#fafaf9');
     }
     updateThemeToggleLabel();
-    if (typeof renderQuoteCaptcha === 'function') {
-        renderQuoteCaptcha();
-    }
 }
 
 function updateThemeToggleLabel() {
@@ -1069,49 +1066,7 @@ function initializeGallery() {
 
 // Contact Form — Formspree AJAX (@formspree/ajax)
 const FORMSPREE_FORM_ID = 'mvgqvvag';
-const HCAPTCHA_SITEKEY = '98eae204-e0a2-4996-83d8-36ba8dbe4cca';
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-function getQuoteCaptchaTheme() {
-    return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-}
-
-function renderQuoteCaptcha() {
-    const el = document.getElementById('quote-captcha');
-    if (!el || !window.hcaptcha) return;
-
-    const theme = getQuoteCaptchaTheme();
-    if (el.dataset.widgetId && el.dataset.currentTheme === theme) return;
-
-    if (el.dataset.widgetId) {
-        window.hcaptcha.remove(el.dataset.widgetId);
-        el.innerHTML = '';
-        delete el.dataset.widgetId;
-    }
-
-    el.dataset.currentTheme = theme;
-    el.dataset.widgetId = String(window.hcaptcha.render(el, {
-        sitekey: HCAPTCHA_SITEKEY,
-        theme: theme,
-    }));
-}
-
-window.hcaptchaOnLoad = function hcaptchaOnLoad() {
-    renderQuoteCaptcha();
-};
-
-function getHcaptchaResponse() {
-    const el = document.getElementById('quote-captcha');
-    if (!el || !window.hcaptcha) return '';
-
-    if (el.dataset.widgetId) {
-        const widgetResponse = window.hcaptcha.getResponse(el.dataset.widgetId);
-        if (widgetResponse) return widgetResponse;
-    }
-
-    const responseField = document.querySelector('#contact-form [name="h-captcha-response"]');
-    return responseField ? responseField.value : '';
-}
 
 function clearQuoteOutcomeMessages() {
     const successEl = document.querySelector('#quote-form [data-fs-success]');
@@ -1123,18 +1078,6 @@ function clearQuoteOutcomeMessages() {
     if (failEl) {
         failEl.textContent = '';
         failEl.removeAttribute('data-fs-active');
-    }
-}
-
-function resetQuoteCaptcha() {
-    const el = document.getElementById('quote-captcha');
-    if (el && el.dataset.widgetId && window.hcaptcha) {
-        window.hcaptcha.reset(el.dataset.widgetId);
-    }
-    const captchaError = document.querySelector('[data-fs-error="captcha"]');
-    if (captchaError) {
-        captchaError.textContent = '';
-        captchaError.removeAttribute('data-fs-active');
     }
 }
 
@@ -1156,11 +1099,6 @@ function clearQuoteFormValidation(form) {
     if (formError) {
         formError.textContent = '';
         formError.removeAttribute('data-fs-active');
-    }
-    const captchaError = form.querySelector('[data-fs-error="captcha"]');
-    if (captchaError) {
-        captchaError.textContent = '';
-        captchaError.removeAttribute('data-fs-active');
     }
 }
 
@@ -1219,16 +1157,6 @@ function validateQuoteForm(form) {
     const emailValue = emailField ? emailField.value : '';
     if (emailValue && !EMAIL_PATTERN.test(emailValue)) {
         setQuoteFieldError(form, 'email', errors.invalidEmail || 'Please enter a valid email address.');
-        valid = false;
-    }
-
-    if (!getHcaptchaResponse()) {
-        const captchaError = form.querySelector('[data-fs-error="captcha"]');
-        const dict = languages[currentLanguage]?.notifications;
-        if (captchaError) {
-            captchaError.textContent = dict?.captchaRequired || 'Please complete the verification.';
-            captchaError.setAttribute('data-fs-active', '');
-        }
         valid = false;
     }
 
@@ -1324,7 +1252,6 @@ function initializeContactForm() {
                 ctx.form.reset();
                 clearQuoteFormValidation(ctx.form);
             }
-            resetQuoteCaptcha();
         },
         onFailure: function() {
             const dict = languages[currentLanguage]?.notifications;
@@ -1337,23 +1264,12 @@ function initializeContactForm() {
             const dict = languages[currentLanguage]?.notifications;
             const message = getFormspreeErrorMessage(error);
 
-            if (/captcha/i.test(message)) {
-                const captchaError = document.querySelector('[data-fs-error="captcha"]');
-                if (captchaError) {
-                    captchaError.textContent = dict?.captchaRequired || message;
-                    captchaError.setAttribute('data-fs-active', '');
-                }
-            }
-
-            // hCaptcha tokens are single-use; force a fresh challenge after any rejection.
-            resetQuoteCaptcha();
-
             showQuoteFormFailure(message, { notify: false });
             showNotification(message, 'info');
         },
         renderSuccess: function(_ctx, message) {
             // The library calls this with null at submit start to clear stale UI.
-            // Do NOT reset the form/captcha here, or the POST would be sent empty.
+            // Do NOT reset the form here, or the POST would be sent empty.
             if (!message) {
                 const successEl = document.querySelector('#quote-form [data-fs-success]');
                 if (successEl) {
