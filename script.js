@@ -1064,8 +1064,11 @@ function initializeGallery() {
     });
 }
 
-// Contact Form — Formspree AJAX (@formspree/ajax)
-const FORMSPREE_FORM_ID = 'mvgqvvag';
+// Contact Form — Web3Forms (same service as the GB and Huan Mao sites)
+// The access key decides which mailbox receives inquiries. Create it at
+// https://web3forms.com with the receiving email address, then paste it here.
+const WEB3FORMS_ACCESS_KEY = 'PASTE_YOUR_WEB3FORMS_ACCESS_KEY';
+const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function clearQuoteOutcomeMessages() {
@@ -1123,7 +1126,7 @@ function trimQuoteFormValues(form) {
 
 function syncQuoteFormMetaFields(form) {
     const emailField = form.querySelector('[name="email"]');
-    const replytoField = form.querySelector('[name="_replyto"]');
+    const replytoField = form.querySelector('[name="replyto"]');
     const tsField = form.querySelector('[name="form_ts"]');
     if (replytoField && emailField) {
         replytoField.value = emailField.value.trim();
@@ -1187,35 +1190,22 @@ function showQuoteFormFailure(message, options) {
     }
 }
 
-function getFormspreeErrorMessage(error) {
+function getQuoteFailedMessage() {
     const dict = languages[currentLanguage]?.notifications;
-    if (!error || typeof error.getFormErrors !== 'function') {
-        return dict?.failed || 'Submission failed. Please try again later or contact us via email.';
-    }
-
-    const formErrors = error.getFormErrors();
-    if (formErrors.length) {
-        return formErrors.map((entry) => entry.message).join(' ');
-    }
-
-    const fieldErrors = typeof error.getAllFieldErrors === 'function' ? error.getAllFieldErrors() : [];
-    if (fieldErrors.length) {
-        return fieldErrors.map((entry) => entry.message).join(' ');
-    }
-
     return dict?.failed || 'Submission failed. Please try again later or contact us via email.';
+}
+
+function setQuoteSubmitting(form, busy) {
+    const btn = form.querySelector('[data-fs-submit-btn]');
+    if (btn) {
+        btn.disabled = busy;
+        btn.classList.toggle('is-loading', busy);
+    }
 }
 
 function initializeContactForm() {
     const form = document.getElementById('contact-form');
     if (!form) return;
-
-    form.addEventListener('submit', function(e) {
-        if (!validateQuoteForm(form)) {
-            e.preventDefault();
-            e.stopImmediatePropagation();
-        }
-    }, true);
 
     form.querySelectorAll('[data-fs-field]').forEach((field) => {
         field.addEventListener('input', function() {
@@ -1229,83 +1219,53 @@ function initializeContactForm() {
         });
     });
 
-    window.formspree = window.formspree || function() {
-        (window.formspree.q = window.formspree.q || []).push(arguments);
-    };
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        clearQuoteOutcomeMessages();
 
-    window.formspree('initForm', {
-        formElement: '#contact-form',
-        formId: FORMSPREE_FORM_ID,
-        onSubmit: function({ form: quoteForm }) {
-            trimQuoteFormValues(quoteForm);
-            syncQuoteFormMetaFields(quoteForm);
-            clearQuoteOutcomeMessages();
-        },
-        onSuccess: function(ctx) {
-            const dict = languages[currentLanguage]?.notifications;
-            showNotification(
-                dict?.success || 'Your message has been sent. We will get back to you soon.',
-                'success'
-            );
-            // Only reset on a genuine success — never at submit start.
-            if (ctx && ctx.form) {
-                ctx.form.reset();
-                clearQuoteFormValidation(ctx.form);
-            }
-        },
-        onFailure: function() {
-            const dict = languages[currentLanguage]?.notifications;
-            showNotification(
-                dict?.failed || 'Submission failed. Please try again later or contact us via email.',
-                'info'
-            );
-        },
-        onError: function(_ctx, error) {
-            const dict = languages[currentLanguage]?.notifications;
-            const message = getFormspreeErrorMessage(error);
+        // Honeypot: real visitors never see or tick this box.
+        const botcheck = form.querySelector('[name="botcheck"]');
+        if (botcheck && botcheck.checked) return;
 
+        if (!validateQuoteForm(form)) return;
+
+        trimQuoteFormValues(form);
+        syncQuoteFormMetaFields(form);
+
+        if (!WEB3FORMS_ACCESS_KEY || WEB3FORMS_ACCESS_KEY.indexOf('PASTE_') === 0) {
+            const message = getQuoteFailedMessage();
             showQuoteFormFailure(message, { notify: false });
             showNotification(message, 'info');
-        },
-        renderSuccess: function(_ctx, message) {
-            // The library calls this with null at submit start to clear stale UI.
-            // Do NOT reset the form here, or the POST would be sent empty.
-            if (!message) {
-                const successEl = document.querySelector('#quote-form [data-fs-success]');
-                if (successEl) {
-                    successEl.textContent = '';
-                    successEl.removeAttribute('data-fs-active');
-                }
-                return;
-            }
-            const dict = languages[currentLanguage]?.notifications;
-            showQuoteFormSuccess(dict?.success || message, { notify: false });
-        },
-        renderFormError: function(_ctx, message) {
-            if (!message) {
-                const errorEl = document.querySelector('#quote-form .quote-form-error[data-fs-error]');
-                if (errorEl) {
-                    errorEl.textContent = '';
-                    errorEl.removeAttribute('data-fs-active');
-                }
-                return;
-            }
-            showQuoteFormFailure(message, { notify: false });
-        },
-        disable: function({ form: quoteForm }) {
-            const btn = quoteForm.querySelector('[data-fs-submit-btn]');
-            if (btn) {
-                btn.disabled = true;
-                btn.classList.add('is-loading');
-            }
-        },
-        enable: function({ form: quoteForm }) {
-            const btn = quoteForm.querySelector('[data-fs-submit-btn]');
-            if (btn) {
-                btn.disabled = false;
-                btn.classList.remove('is-loading');
-            }
-        },
+            return;
+        }
+
+        const data = new FormData(form);
+        data.delete('botcheck');
+        data.set('access_key', WEB3FORMS_ACCESS_KEY);
+        data.set('page_language', currentLanguage);
+
+        setQuoteSubmitting(form, true);
+        fetch(WEB3FORMS_ENDPOINT, {
+            method: 'POST',
+            headers: { Accept: 'application/json' },
+            body: data,
+        })
+            .then((res) => res.json())
+            .then((json) => {
+                if (!json || !json.success) throw new Error((json && json.message) || 'failed');
+                const dict = languages[currentLanguage]?.notifications;
+                const message = dict?.success || 'Your message has been sent. We will get back to you soon.';
+                showQuoteFormSuccess(message, { notify: false });
+                showNotification(message, 'success');
+                form.reset();
+                clearQuoteFormValidation(form);
+            })
+            .catch(() => {
+                const message = getQuoteFailedMessage();
+                showQuoteFormFailure(message, { notify: false });
+                showNotification(message, 'info');
+            })
+            .finally(() => setQuoteSubmitting(form, false));
     });
 }
 
