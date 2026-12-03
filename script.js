@@ -1,5 +1,10 @@
 // Top Performance Vietnam - Website JavaScript
 let currentLanguage = 'en';
+// 網站只提供英文和繁體中文，預設英文
+const SUPPORTED_LANGUAGES = ['en', 'zh-TW'];
+function isSupportedLanguage(lang) {
+    return SUPPORTED_LANGUAGES.includes(lang) && !!languages[lang];
+}
 let productsSwiper = null;
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -90,7 +95,7 @@ function initializeLanguage() {
     const urlLang = new URLSearchParams(location.search).get('lang');
     const savedLang = localStorage.getItem('preferredLanguage');
     const initial = urlLang || savedLang;
-    if (initial && languages[initial]) {
+    if (initial && isSupportedLanguage(initial)) {
         currentLanguage = initial;
     }
     // 同步 <html lang>，利於 SEO 與無障礙，並避免 Safari 排版怪異
@@ -100,7 +105,7 @@ function initializeLanguage() {
 }
 
 function switchLanguage(lang) {
-    if (!languages[lang]) return;
+    if (!isSupportedLanguage(lang)) return;
     const previousScrollY = window.scrollY || document.documentElement.scrollTop || 0;
 
     currentLanguage = lang;
