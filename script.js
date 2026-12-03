@@ -1067,7 +1067,7 @@ function initializeGallery() {
 // Contact Form — Web3Forms (same service as the GB and Huan Mao sites)
 // The access key decides which mailbox receives inquiries. Create it at
 // https://web3forms.com with the receiving email address, then paste it here.
-const WEB3FORMS_ACCESS_KEY = 'PASTE_YOUR_WEB3FORMS_ACCESS_KEY';
+const WEB3FORMS_ACCESS_KEY = 'b0b7a1f5-94f2-46a0-8919-2a7f7d136153';
 const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
