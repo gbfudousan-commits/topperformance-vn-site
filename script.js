@@ -1,7 +1,7 @@
 // Top Performance Vietnam - Website JavaScript
 let currentLanguage = 'en';
-// 網站只提供英文和繁體中文，預設英文
-const SUPPORTED_LANGUAGES = ['en', 'zh-TW'];
+// 網站提供的語言，預設英文
+const SUPPORTED_LANGUAGES = ['en', 'zh-TW', 'vi', 'fr', 'es', 'ja'];
 function isSupportedLanguage(lang) {
     return SUPPORTED_LANGUAGES.includes(lang) && !!languages[lang];
 }

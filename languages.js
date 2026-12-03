@@ -1,4 +1,4 @@
-// 多國語言系統 - 支援六種語言
+// 多國語言系統
 const languages = {
     en: {
         nav: {
@@ -385,6 +385,774 @@ const languages = {
             commercialDesc: "Executive desks, height-adjustable desks, cabinets, metal shelving",
             industrial: "Industrial & Others",
             industrialDesc: "Blow-molded pallets, magnetic clips, plastic components, tools"
+        }
+    },
+    fr: {
+        nav: {
+            home: "Accueil",
+            about: "À propos",
+            capabilities: "Fabrication",
+            products: "Produits",
+            services: "Services",
+            certification: "Certifications",
+            quality: "Qualité",
+            contact: "Contact",
+            selectLanguage: "Choisir la langue",
+            closeLanguage: "Fermer le menu des langues",
+            consultBtn: "Demander un devis",
+            craft: "Savoir-faire",
+            testing: "Qualité",
+            workplace: "Cadre de travail",
+            whoWeServe: "Clients"
+        },
+        theme: {
+            light: "Passer en mode clair",
+            dark: "Passer en mode sombre"
+        },
+        hero: {
+            title: "Votre partenaire OEM/ODM de confiance<br>pour la fabrication de meubles",
+            subtitle: "Top Performance Vietnam allie plus de 39 ans d'expertise aux avantages douaniers du Vietnam. Nous servons les marques de meubles américaines, les entreprises qui délocalisent leur production depuis la Chine et nos partenaires du monde entier, avec des solutions OEM/ODM de haute qualité à coût maîtrisé.",
+            learnMore: "En savoir plus",
+            contactUs: "Nous contacter",
+            stats: {
+                experience: "Années d'expertise",
+                employees: "Collaborateurs qualifiés",
+                factory: "m² d'usine",
+                locations: "Sites de production"
+            }
+        },
+        vietnamAdvantage: {
+            title: "L'avantage de la fabrication au Vietnam",
+            subtitle: "Des atouts stratégiques pour le commerce mondial en {YEAR}",
+            tariffTitle: "Avantages douaniers aux États-Unis",
+            tariffContent: "Le Vietnam bénéficie d'un traitement tarifaire préférentiel avec les États-Unis et échappe aux droits supplémentaires imposés à de nombreux autres pays, ce qui représente des économies importantes pour votre entreprise.",
+            costTitle: "Compétitivité des coûts",
+            costContent: "Réduisez vos coûts de main-d'œuvre et d'exploitation tout en conservant des standards de qualité élevés, pour un excellent retour sur investissement.",
+            supplyTitle: "Une chaîne d'approvisionnement solide",
+            supplyContent: "Une infrastructure logistique complète et une situation géographique stratégique pour une distribution mondiale efficace."
+        },
+        certifications: {
+            title: "Certifications qualité et sécurité",
+            subtitle: "Conformité complète aux normes des marchés internationaux",
+            iso9001: {
+                title: "ISO 9001",
+                description: "Certification du système de management de la qualité, garantissant une qualité constante et la satisfaction des clients.",
+                benefit1: "Assurance qualité",
+                benefit2: "Satisfaction client"
+            },
+            iso14001: {
+                title: "ISO 14001",
+                description: "Certification du système de management environnemental, témoignant de notre engagement en faveur de l'environnement.",
+                benefit1: "Protection de l'environnement",
+                benefit2: "Développement durable"
+            },
+            cpsia: {
+                title: "Conformité CPSIA",
+                description: "Conforme à la loi américaine sur l'amélioration de la sécurité des produits de consommation (CPSIA), garantissant la sécurité des produits pour enfants.",
+                benefit1: "Sécurité des enfants",
+                benefit2: "Marché américain"
+            },
+            astm: {
+                title: "Normes ASTM",
+                description: "Conforme aux normes de sécurité et de qualité de l'American Society for Testing and Materials.",
+                benefit1: "Sécurité des matériaux",
+                benefit2: "Reconnaissance internationale"
+            },
+            cpsc: {
+                title: "Conformité CPSC",
+                description: "Conforme aux exigences de la Consumer Product Safety Commission des États-Unis, garantissant le respect des normes de sécurité américaines.",
+                benefit1: "Sécurité des consommateurs",
+                benefit2: "Conformité réglementaire"
+            }
+        },
+        environmental: {
+            title: "Excellence environnementale",
+            subtitle: "Une fabrication durable pour un avenir meilleur",
+            fsc: {
+                title: "Certification FSC",
+                description: "Certification du Forest Stewardship Council garantissant un approvisionnement en bois responsable et une gestion durable des forêts.",
+                benefit1: "Sylviculture durable",
+                benefit2: "Approvisionnement responsable"
+            },
+            carb: {
+                title: "Conformité CARB",
+                description: "Conforme aux normes d'émission de formaldéhyde du California Air Resources Board pour les produits en bois.",
+                benefit1: "Faibles émissions de formaldéhyde",
+                benefit2: "Protection de la qualité de l'air"
+            },
+            greenguard: {
+                title: "Certification GREENGUARD",
+                description: "Certification de faibles émissions chimiques, pour des intérieurs plus sains.",
+                benefit1: "Air intérieur plus sain",
+                benefit2: "Faibles émissions chimiques"
+            },
+            benefits: {
+                title: "Bénéfices environnementaux",
+                description: "Nos certifications environnementales garantissent des produits plus sains, un impact environnemental réduit et le respect des exigences mondiales de durabilité."
+            }
+        },
+        contact: {
+            title: "Nous contacter",
+            subtitle: "Contactez-nous pour un devis gratuit et des conseils professionnels.",
+            cta: {
+                title: "De la conception à la production en série, nous donnons vie à vos projets",
+                lead: "Décrivez-nous votre produit et notre équipe vous proposera une solution OEM/ODM sur mesure.",
+                highlight1: "OEM et ODM clés en main",
+                highlight2: "Plus de 39 ans d'expérience industrielle",
+                highlight3: "L'avantage de la production au Vietnam",
+                emailButton: "Écrire à growth@topperform.com",
+                responseNote: "Nous répondons généralement sous 1 à 2 jours ouvrés.",
+                socialLabel: "Suivez-nous"
+            },
+            formTitle: "Demande de devis en ligne",
+            formSubtitle: "Présentez-nous votre projet et nous vous répondrons avec une proposition adaptée.",
+            phone: {
+                title: "Téléphone",
+                label: "Téléphone :"
+            },
+            mobile: {
+                label: "Mobile :"
+            },
+            japan: {
+                label: "Japon :"
+            },
+            china: {
+                label: "Chine :"
+            },
+            online: {
+                title: "Contact en ligne"
+            },
+            email: {
+                label: "E-mail :"
+            },
+            website: {
+                label: "Site web :"
+            },
+            address: {
+                title: "Adresse de l'entreprise",
+                full: "Area A-CN-2, Quynh Giao Industrial cluster, Quynh Giao commune, Quynh Phu district, Thai Binh province 413760, Vietnam"
+            },
+            form: {
+                name: "Nom du contact *",
+                email: "E-mail du contact *",
+                phone: "Téléphone",
+                company: "Nom de l'entreprise",
+                website: "Site web de l'entreprise",
+                message: "Message *",
+                submit: "Envoyer la demande"
+            },
+            formErrors: {
+                required: "Ce champ est obligatoire.",
+                invalidEmail: "Veuillez saisir une adresse e-mail valide.",
+                whitespace: "Ce champ ne peut pas être vide ni contenir uniquement des espaces."
+            }
+        },
+        about: {
+            title: "À propos de Top Performance Vietnam",
+            lead: "Un savoir-faire hérité, ancré au Vietnam, au service du monde entier.",
+            subtitle: "Fondée en 2024, Top Performance Vietnam est une filiale à 100 % de Tang Zhou Enterprise (Taïwan). Forte des plus de 39 ans d'expertise de sa maison mère dans la fabrication de meubles, elle a investi plusieurs millions dans une base de production intégrée de 70 000 m² dans la province de Thai Binh, au Vietnam.",
+            partner: "Plus qu'un fabricant, nous sommes votre partenaire stratégique. En combinant les atouts de la chaîne d'approvisionnement vietnamienne et ses avantages douaniers, nous offrons à nos clients internationaux des services OEM/ODM de haute qualité à coût maîtrisé.",
+            capabilities: {
+                title: "Des capacités complètes",
+                description: "Des installations de pointe : ateliers de travail des métaux, lignes de peinture entièrement automatisées, centres d'usinage CNC de panneaux et équipements de moulage par injection."
+            },
+            quality: {
+                title: "Assurance qualité",
+                description: "Notre laboratoire interne garantit la conformité aux normes internationales grâce à des protocoles d'essai rigoureux et à un programme de certification complet."
+            },
+            flexibility: {
+                title: "Flexibilité mondiale",
+                description: "Nous tirons parti des atouts stratégiques du Vietnam et de son écosystème industriel mature pour offrir des services de personnalisation flexibles à nos clients du monde entier."
+            }
+        },
+        products: {
+            title: "Produits phares",
+            subtitle: "Mobilier de bureau, mobilier scolaire et de formation, mobilier pour enfants, mobilier d'intérieur et ameublement.",
+            loading: "Chargement des produits...",
+            noProducts: "Espace produits en construction",
+            noProductsDesc: "Nous préparons avec soin la présentation de nos produits. Les produits de qualité de Top Performance Vietnam arrivent bientôt.",
+            introLine1: "Top Performance Vietnam est spécialisée dans le mobilier de bureau, le mobilier scolaire et de formation et l'ameublement de haute qualité.",
+            introLine2: "Notre gamme comprend du mobilier de bureau, des armoires de rangement, du mobilier pour enfants et de nombreuses séries pour répondre aux besoins variés de nos clients.",
+            viewDetails: "Voir les détails",
+            features: {
+                multifunctional: "Multifonction",
+                flexibleDesign: "Conception flexible",
+                safeEcoFriendly: "Sûr et écologique",
+                childSpecific: "Conçu pour les enfants",
+                minimalistDesign: "Design minimaliste",
+                spaceOptimization: "Gain de place",
+                largeCapacity: "Grande capacité",
+                officeSpecific: "Conçu pour le bureau",
+                flexibleApplication: "Usages variés"
+            },
+            details: {
+                photos: "Photos du produit",
+                description: "Description du produit",
+                specifications: "Caractéristiques techniques",
+                width: "Largeur",
+                depth: "Profondeur",
+                height: "Hauteur",
+                weight: "Poids"
+            },
+            flipTable: {
+                title: "Table rabattable",
+                description: "Table rabattable multifonction et flexible, adaptée aux bureaux et aux espaces éducatifs modernes."
+            },
+            childWardrobe: {
+                title: "Armoire enfant à deux portes, finition bois blanc",
+                description: "Une armoire pour enfants élégante, pratique, sûre et écologique."
+            },
+            bookshelf: {
+                title: "Bibliothèque ouverte cubique en bois naturel",
+                description: "Bibliothèque de rangement au design moderne et minimaliste, qui optimise l'espace."
+            },
+            fileCabinet: {
+                title: "Armoire à dossiers haute à deux portes, blanc et gris",
+                description: "Solution de rangement de documents de grande capacité pour le bureau."
+            },
+            storageCabinet: {
+                title: "Armoire de rangement multifonction",
+                description: "Une solution de rangement flexible, adaptée à tous les espaces."
+            }
+        },
+        expo: {
+            title: "Retrouvez-nous à EDSpaces 2025",
+            subtitle: "Greater Columbus Convention Center, États-Unis",
+            lead: "Nous y présenterons nos solutions de mobilier scolaire et éducatif.",
+            details: {
+                dateLabel: "Dates",
+                dateValue: "5–7 novembre 2025",
+                locationLabel: "Lieu",
+                locationValue: "Greater Columbus Convention Center, Columbus, Ohio, États-Unis",
+                boothLabel: "Stand",
+                boothValue: "1153"
+            },
+            cta: "Visiteurs et partenaires du secteur sont les bienvenus sur notre stand.",
+            viewCatalog: "Voir le catalogue numérique"
+        },
+        footer: {
+            company: {
+                name: "Top Performance Vietnam",
+                description: "Fabricant de meubles professionnel offrant des solutions OEM/ODM clés en main, avec l'ambition d'être votre partenaire privilégié pour vos achats de mobilier dans le monde entier."
+            },
+            links: {
+                title: "Liens rapides",
+                privacy: "Politique de confidentialité",
+                terms: "",
+                sitemap: ""
+            },
+            contact: {
+                title: "Coordonnées",
+                phone: "Téléphone :",
+                email: "E-mail :",
+                address: "Adresse :",
+                website: "Site web :",
+                location: "Area A-CN-2, Quynh Giao Industrial cluster, Quynh Giao commune, Quynh Phu district, Thai Binh province 413760, Vietnam"
+            },
+            services: {
+                title: "Services",
+                metalProcessing: "Travail des métaux",
+                injectionMolding: "Moulage par injection",
+                powderCoating: "Revêtement par poudre",
+                moldManufacturing: "Fabrication de moules",
+                woodProcessing: "Travail du bois",
+                oneStopService: "Service clés en main"
+            },
+            copyright: "© {YEAR} Top Performance Vietnam Co., Ltd. Tous droits réservés"
+        },
+        privacy: {
+            content: "Nous n'effectuons aucun suivi intersites, aucune analyse comportementale ni aucun reciblage publicitaire, et n'utilisons pas de cookies superflus. Les informations envoyées via nos formulaires servent uniquement à répondre à votre demande et ne sont jamais transmises à des tiers."
+        },
+        notifications: {
+            sending: "Envoi en cours...",
+            success: "Votre message a bien été envoyé. Nous vous répondrons rapidement.",
+            missingRequired: "Veuillez remplir les champs obligatoires.",
+            failed: "L'envoi a échoué. Veuillez réessayer plus tard ou nous contacter par e-mail.",
+            quotaExceeded: "Limite mensuelle d'envois atteinte. Veuillez nous contacter par e-mail.",
+            captchaRequired: "Veuillez effectuer la vérification."
+        },
+        chat: {
+            placeholder: "Saisissez votre message...",
+            welcome: "Bonjour, je suis Nancy. Comment puis-je vous aider pour vos projets de fabrication de meubles ?"
+        },
+        capabilities: {
+            title: "Des capacités de fabrication complètes",
+            subtitle: "Des solutions de production clés en main",
+            overview: "Aperçu de nos services de fabrication",
+            plastic: {
+                title: "Transformation avancée des plastiques",
+                description: "Impression 3D, usinage CNC, moulage par injection et extrusion-soufflage de pointe pour des pièces plastiques de précision.",
+                features: {
+                    feature1: "Impression 3D",
+                    feature2: "Découpe CNC",
+                    feature3: "Moulage par injection",
+                    feature4: "Extrusion-soufflage"
+                }
+            },
+            metal: {
+                title: "Travail des métaux professionnel",
+                description: "Un atelier de métallerie complet équipé de tours CNC, de presses d'emboutissage, de postes de soudage et de traitement de surface.",
+                features: {
+                    feature1: "Tours CNC",
+                    feature2: "Emboutissage",
+                    feature3: "Soudage professionnel",
+                    feature4: "Traitement de surface"
+                }
+            },
+            wood: {
+                title: "Travail du bois professionnel",
+                description: "Un atelier de menuiserie complet, alliant usinage CNC de panneaux et savoir-faire artisanal.",
+                features: {
+                    feature1: "Panneaux CNC",
+                    feature2: "Découpe de précision",
+                    feature3: "Savoir-faire artisanal",
+                    feature4: "Finition de surface"
+                }
+            },
+            service: {
+                title: "Service clés en main",
+                description: "Un service complet, de la conception et du prototypage jusqu'à la production en série et l'expédition, pour éliminer les obstacles de communication et réduire les coûts.",
+                features: {
+                    feature1: "Conception et prototypes",
+                    feature2: "Production en série",
+                    feature3: "Contrôle qualité",
+                    feature4: "Logistique et expédition"
+                }
+            }
+        },
+        whoWeServe: {
+            title: "Nos clients",
+            subtitle: "Votre partenaire OEM/ODM de confiance pour la fabrication de meubles",
+            usBrands: "Marques de meubles américaines",
+            usBrandsDesc: "Grandes marques de mobilier présentes dans tout le réseau de distribution américain : nous livrons la qualité à grande échelle.",
+            relocation: "Délocalisation de production",
+            relocationDesc: "Entreprises confrontées aux droits de douane américains ou souhaitant diversifier leur chaîne d'approvisionnement : nous facilitons le transfert de votre production au Vietnam.",
+            global: "Partenaires internationaux",
+            globalDesc: "Fabricants de meubles vietnamiens, chinois, japonais et coréens : nous accueillons les projets ODM et les partenariats de capacité.",
+            startups: "Start-ups et entreprises en croissance",
+            startupsDesc: "Nouvelles marques ou marques à capacité limitée : notre conception ODM et notre fabrication OEM accélèrent votre mise sur le marché."
+        },
+        craft: {
+            title: "Savoir-faire et technologie",
+            subtitle: "Une chaîne de production complète, du développement des moules à l'assemblage final",
+            mold: { title: "Conception et fabrication de moules", desc: "Analyse DFM et simulation d'écoulement, usinage CNC haute précision, électroérosion et découpe au fil pour une précision au micron. Livraison en 30 à 60 jours." },
+            metalPipe: { title: "Transformation de tubes métalliques", desc: "Découpe CNC, cintrage 3D, emboutissage et soudage avancés pour tubes ronds, carrés et sur mesure. 14 presses (25 à 110 tonnes) avec contrôle intégré." },
+            sheetMetal: { title: "Travail de la tôle", desc: "Découpe laser haute précision (±0,1 mm), pliage CNC 4/6 axes et plusieurs procédés de soudage. Acier au carbone, inox et aluminium jusqu'à 20 mm." },
+            panel: { title: "Usinage de panneaux", desc: "Ligne complète : découpe CNC, placage de chants (PUR), perçage six faces, avec intégration MES/ERP. Panneaux de particules, MDF, TFL et contreplaqué." },
+            blowMolding: { title: "Extrusion-soufflage", desc: "Extrusion-soufflage de fort tonnage pour grandes pièces creuses. Matériaux HDPE/PP, épaisseur de paroi programmable, plateaux de meubles grandeur nature d'une seule pièce." },
+            injection: { title: "Moulage par injection", desc: "Presses de 120 à 1 250 tonnes à servo-hydraulique de précision. PP, ABS, nylon, PC et composites chargés de fibre de verre. Durée de vie des moules supérieure à 500 000 cycles." },
+            powderCoating: { title: "Revêtement par poudre", desc: "Ligne automatisée de 595 mètres avec prétraitement en 21 étapes, robots suisses pour un revêtement uniforme, récupération de poudre et production 24 h/24, 7 j/7." },
+            assembly: { title: "Assemblage et contrôle qualité", desc: "Trois lignes d'assemblage semi-automatiques réunissant composants métalliques, plastiques et panneaux. Postes guidés par SOP, avec contrôles en ligne et finaux." }
+        },
+        testing: {
+            title: "Des essais rigoureux",
+            subtitle: "Notre engagement qualité : normes internationales et essais avancés pour protéger la qualité de vos produits",
+            lead: "Nous disposons d'un laboratoire interne indépendant, équipé pour réaliser l'ensemble des essais, de l'analyse des matériaux aux tests de durée de vie, afin que chaque étape, des matières premières à l'expédition, réponde aux normes de sécurité et de qualité les plus exigeantes au monde."
+        },
+        workplace: {
+            title: "Un cadre de travail bienveillant",
+            subtitle: "Chez Top Performance Vietnam, nos collaborateurs ne sont pas seulement des employés, mais une grande famille.",
+            lead: "Nous nous efforçons de créer une ambiance détendue et accueillante, où chacun se sent aussi à l'aise qu'à la maison. Nous sommes convaincus que la sérénité mène à l'excellence.",
+            compensation: "Rémunération compétitive",
+            compensationDesc: "Des salaires et avantages qui valorisent réellement votre contribution.",
+            workLife: "Équilibre vie pro / vie perso",
+            workLifeDesc: "Des horaires raisonnables, dans le respect de votre temps personnel.",
+            ethics: "Exigences éthiques",
+            ethicsDesc: "Respect strict du droit du travail international et tolérance zéro pour le travail forcé."
+        },
+        productTypes: {
+            title: "Catégories de produits",
+            subtitle: "Solutions pour l'éducation, le tertiaire et l'industrie, en OEM comme en ODM",
+            educational: "Éducation",
+            educationalDesc: "Bureaux et chaises d'élèves, tables modulaires",
+            commercial: "Tertiaire",
+            commercialDesc: "Bureaux de direction, bureaux réglables en hauteur, armoires, rayonnages métalliques",
+            industrial: "Industrie et autres",
+            industrialDesc: "Palettes soufflées, clips magnétiques, composants plastiques, outils"
+        }
+    },
+    es: {
+        nav: {
+            home: "Inicio",
+            about: "Nosotros",
+            capabilities: "Fabricación",
+            products: "Productos",
+            services: "Servicios",
+            certification: "Certificaciones",
+            quality: "Calidad",
+            contact: "Contacto",
+            selectLanguage: "Seleccionar idioma",
+            closeLanguage: "Cerrar el menú de idiomas",
+            consultBtn: "Solicitar cotización",
+            craft: "Procesos",
+            testing: "Calidad",
+            workplace: "Entorno laboral",
+            whoWeServe: "Clientes"
+        },
+        theme: {
+            light: "Cambiar a modo claro",
+            dark: "Cambiar a modo oscuro"
+        },
+        hero: {
+            title: "Su socio OEM/ODM de confianza<br>en fabricación de muebles",
+            subtitle: "Top Performance Vietnam combina más de 39 años de experiencia con las ventajas arancelarias de Vietnam. Atendemos a marcas de muebles de EE. UU., a empresas que trasladan su producción desde China y a socios de todo el mundo, con soluciones OEM/ODM de alta calidad y costos competitivos.",
+            learnMore: "Más información",
+            contactUs: "Contáctenos",
+            stats: {
+                experience: "Años de experiencia",
+                employees: "Profesionales",
+                factory: "m² de planta",
+                locations: "Plantas de producción"
+            }
+        },
+        vietnamAdvantage: {
+            title: "La ventaja de fabricar en Vietnam",
+            subtitle: "Beneficios estratégicos para el comercio global en {YEAR}",
+            tariffTitle: "Ventajas arancelarias en EE. UU.",
+            tariffContent: "Vietnam goza de un trato arancelario preferente con EE. UU. y evita los aranceles adicionales impuestos a muchos otros países, lo que supone un ahorro importante para su empresa.",
+            costTitle: "Costos competitivos",
+            costContent: "Reduzca los costos laborales y operativos sin renunciar a altos estándares de calidad, con un excelente retorno de su inversión.",
+            supplyTitle: "Cadena de suministro sólida",
+            supplyContent: "Una infraestructura de suministro completa y una ubicación estratégica para una distribución global eficiente."
+        },
+        certifications: {
+            title: "Certificaciones de calidad y seguridad",
+            subtitle: "Cumplimiento integral de normas para los mercados globales",
+            iso9001: {
+                title: "ISO 9001",
+                description: "Certificación del sistema de gestión de calidad que garantiza una calidad constante y la satisfacción del cliente.",
+                benefit1: "Aseguramiento de la calidad",
+                benefit2: "Satisfacción del cliente"
+            },
+            iso14001: {
+                title: "ISO 14001",
+                description: "Certificación del sistema de gestión ambiental que demuestra nuestro compromiso con el medio ambiente.",
+                benefit1: "Protección ambiental",
+                benefit2: "Desarrollo sostenible"
+            },
+            cpsia: {
+                title: "Cumplimiento CPSIA",
+                description: "Cumple con la Ley de Mejora de la Seguridad de los Productos de Consumo de EE. UU. (CPSIA), garantizando la seguridad de los productos infantiles.",
+                benefit1: "Seguridad infantil",
+                benefit2: "Mercado estadounidense"
+            },
+            astm: {
+                title: "Normas ASTM",
+                description: "Cumple con las normas de seguridad y calidad de la American Society for Testing and Materials.",
+                benefit1: "Seguridad de materiales",
+                benefit2: "Reconocimiento internacional"
+            },
+            cpsc: {
+                title: "Cumplimiento CPSC",
+                description: "Cumple con los requisitos de la Comisión de Seguridad de Productos de Consumo de EE. UU. (CPSC), garantizando que los productos cumplan las normas de seguridad estadounidenses.",
+                benefit1: "Seguridad del consumidor",
+                benefit2: "Cumplimiento normativo"
+            }
+        },
+        environmental: {
+            title: "Excelencia ambiental",
+            subtitle: "Fabricación sostenible para un futuro mejor",
+            fsc: {
+                title: "Certificación FSC",
+                description: "Certificación del Forest Stewardship Council que garantiza un abastecimiento responsable de madera y una gestión forestal sostenible.",
+                benefit1: "Silvicultura sostenible",
+                benefit2: "Abastecimiento responsable"
+            },
+            carb: {
+                title: "Cumplimiento CARB",
+                description: "Cumple con las normas de emisión de formaldehído para productos de madera del California Air Resources Board.",
+                benefit1: "Bajas emisiones de formaldehído",
+                benefit2: "Protección de la calidad del aire"
+            },
+            greenguard: {
+                title: "Certificación GREENGUARD",
+                description: "Certificación de bajas emisiones químicas para ambientes interiores más saludables.",
+                benefit1: "Ambiente interior saludable",
+                benefit2: "Bajas emisiones químicas"
+            },
+            benefits: {
+                title: "Beneficios ambientales",
+                description: "Nuestras certificaciones ambientales garantizan productos más saludables, un menor impacto ambiental y el cumplimiento de los requisitos globales de sostenibilidad."
+            }
+        },
+        contact: {
+            title: "Contáctenos",
+            subtitle: "Contáctenos para obtener una cotización gratuita y asesoría profesional.",
+            cta: {
+                title: "Del diseño a la producción en serie, hacemos realidad su proyecto",
+                lead: "Cuéntenos qué necesita y nuestro equipo le preparará una propuesta OEM/ODM a la medida.",
+                highlight1: "OEM y ODM integral",
+                highlight2: "Más de 39 años de experiencia en fabricación",
+                highlight3: "La ventaja de producir en Vietnam",
+                emailButton: "Escribir a growth@topperform.com",
+                responseNote: "Normalmente respondemos en 1 a 2 días hábiles.",
+                socialLabel: "Síganos"
+            },
+            formTitle: "Solicitud de cotización en línea",
+            formSubtitle: "Cuéntenos los detalles de su proyecto y le responderemos con una propuesta a la medida.",
+            phone: {
+                title: "Teléfono",
+                label: "Teléfono:"
+            },
+            mobile: {
+                label: "Móvil:"
+            },
+            japan: {
+                label: "Japón:"
+            },
+            china: {
+                label: "China:"
+            },
+            online: {
+                title: "Contacto en línea"
+            },
+            email: {
+                label: "Correo:"
+            },
+            website: {
+                label: "Sitio web:"
+            },
+            address: {
+                title: "Dirección de la empresa",
+                full: "Area A-CN-2, Quynh Giao Industrial cluster, Quynh Giao commune, Quynh Phu district, Thai Binh province 413760, Vietnam"
+            },
+            form: {
+                name: "Nombre de contacto *",
+                email: "Correo de contacto *",
+                phone: "Teléfono",
+                company: "Nombre de la empresa",
+                website: "Sitio web de la empresa",
+                message: "Mensaje *",
+                submit: "Enviar consulta"
+            },
+            formErrors: {
+                required: "Este campo es obligatorio.",
+                invalidEmail: "Ingrese un correo electrónico válido.",
+                whitespace: "Este campo no puede estar vacío ni contener solo espacios."
+            }
+        },
+        about: {
+            title: "Acerca de Top Performance Vietnam",
+            lead: "Experiencia heredada, con raíces en Vietnam, al servicio del mundo.",
+            subtitle: "Fundada en 2024, Top Performance Vietnam es una filial de propiedad total de Tang Zhou Enterprise (Taiwán). Con más de 39 años de experiencia de su empresa matriz en la fabricación de muebles, ha invertido millones en una base de producción integrada de 70.000 m² en la provincia de Thai Binh, Vietnam.",
+            partner: "Somos más que un fabricante: somos su socio estratégico. Al integrar las ventajas de la cadena de suministro y los beneficios arancelarios de Vietnam, ofrecemos a clientes de todo el mundo servicios OEM/ODM de alta calidad y costos competitivos.",
+            capabilities: {
+                title: "Capacidades integrales",
+                description: "Instalaciones de última generación: talleres de procesamiento de metal, líneas de pintura totalmente automatizadas, centros CNC de procesamiento de tableros y equipos de moldeo por inyección."
+            },
+            quality: {
+                title: "Aseguramiento de la calidad",
+                description: "Nuestro laboratorio propio garantiza el cumplimiento de las normas internacionales mediante rigurosos protocolos de ensayo y un programa integral de certificación."
+            },
+            flexibility: {
+                title: "Flexibilidad global",
+                description: "Aprovechamos las ventajas estratégicas de Vietnam y su ecosistema industrial consolidado para ofrecer servicios de personalización flexibles a clientes de todo el mundo."
+            }
+        },
+        products: {
+            title: "Productos destacados",
+            subtitle: "Muebles de oficina, mobiliario educativo y de capacitación, muebles infantiles, muebles de interior y decoración del hogar.",
+            loading: "Cargando productos...",
+            noProducts: "Sección de productos en construcción",
+            noProductsDesc: "Estamos preparando con cuidado la presentación de nuestros productos. Muy pronto conocerá los productos de calidad de Top Performance Vietnam.",
+            introLine1: "Top Performance Vietnam es especialista en muebles de oficina, mobiliario educativo y de capacitación, y artículos para el hogar de alta calidad.",
+            introLine2: "Nuestra gama incluye muebles de oficina, armarios de almacenamiento, muebles infantiles y diversas series para cubrir las distintas necesidades de nuestros clientes.",
+            viewDetails: "Ver detalles",
+            features: {
+                multifunctional: "Multifuncional",
+                flexibleDesign: "Diseño flexible",
+                safeEcoFriendly: "Seguro y ecológico",
+                childSpecific: "Para niños",
+                minimalistDesign: "Diseño minimalista",
+                spaceOptimization: "Ahorro de espacio",
+                largeCapacity: "Gran capacidad",
+                officeSpecific: "Para oficina",
+                flexibleApplication: "Uso versátil"
+            },
+            details: {
+                photos: "Fotos del producto",
+                description: "Descripción del producto",
+                specifications: "Especificaciones",
+                width: "Ancho",
+                depth: "Fondo",
+                height: "Alto",
+                weight: "Peso"
+            },
+            flipTable: {
+                title: "Mesa abatible",
+                description: "Mesa abatible multifuncional y flexible, ideal para oficinas y espacios educativos modernos."
+            },
+            childWardrobe: {
+                title: "Ropero infantil de dos puertas, veta de madera blanca",
+                description: "Ropero infantil de diseño atractivo, práctico, seguro y ecológico."
+            },
+            bookshelf: {
+                title: "Librero abierto cúbico de madera natural",
+                description: "Librero de diseño moderno y minimalista que aprovecha mejor el espacio."
+            },
+            fileCabinet: {
+                title: "Archivero alto de dos puertas, blanco y gris",
+                description: "Solución de archivo de gran capacidad para oficinas."
+            },
+            storageCabinet: {
+                title: "Armario de almacenamiento multifuncional",
+                description: "Solución de almacenamiento flexible para todo tipo de espacios."
+            }
+        },
+        expo: {
+            title: "Visítenos en EDSpaces 2025",
+            subtitle: "Greater Columbus Convention Center, EE. UU.",
+            lead: "Presentaremos nuestras soluciones de mobiliario escolar y educativo.",
+            details: {
+                dateLabel: "Fechas",
+                dateValue: "5 al 7 de noviembre de 2025",
+                locationLabel: "Lugar",
+                locationValue: "Greater Columbus Convention Center, Columbus, Ohio, EE. UU.",
+                boothLabel: "Stand",
+                boothValue: "1153"
+            },
+            cta: "Damos una cordial bienvenida a visitantes y socios del sector a nuestro stand.",
+            viewCatalog: "Ver catálogo digital"
+        },
+        footer: {
+            company: {
+                name: "Top Performance Vietnam",
+                description: "Fabricante profesional de muebles con soluciones OEM/ODM integrales, comprometido a ser su socio preferido para la compra de mobiliario a nivel mundial."
+            },
+            links: {
+                title: "Enlaces rápidos",
+                privacy: "Política de privacidad",
+                terms: "",
+                sitemap: ""
+            },
+            contact: {
+                title: "Información de contacto",
+                phone: "Teléfono:",
+                email: "Correo:",
+                address: "Dirección:",
+                website: "Sitio web:",
+                location: "Area A-CN-2, Quynh Giao Industrial cluster, Quynh Giao commune, Quynh Phu district, Thai Binh province 413760, Vietnam"
+            },
+            services: {
+                title: "Servicios",
+                metalProcessing: "Procesamiento de metal",
+                injectionMolding: "Moldeo por inyección",
+                powderCoating: "Pintura en polvo",
+                moldManufacturing: "Fabricación de moldes",
+                woodProcessing: "Procesamiento de madera",
+                oneStopService: "Servicio integral"
+            },
+            copyright: "© {YEAR} Top Performance Vietnam Co., Ltd. Todos los derechos reservados"
+        },
+        privacy: {
+            content: "No realizamos seguimiento entre sitios, análisis de comportamiento ni remarketing, y no usamos cookies innecesarias. La información que envía mediante los formularios se utiliza únicamente para responder a su consulta y no se comparte con terceros."
+        },
+        notifications: {
+            sending: "Enviando...",
+            success: "Su mensaje se envió correctamente. Le responderemos pronto.",
+            missingRequired: "Complete los campos obligatorios.",
+            failed: "No se pudo enviar. Inténtelo de nuevo más tarde o escríbanos por correo.",
+            quotaExceeded: "Se alcanzó el límite mensual de envíos. Escríbanos por correo.",
+            captchaRequired: "Complete la verificación."
+        },
+        chat: {
+            placeholder: "Escriba su mensaje...",
+            welcome: "Hola, soy Nancy. ¿En qué puedo ayudarle con sus necesidades de fabricación de muebles?"
+        },
+        capabilities: {
+            title: "Capacidades de fabricación integrales",
+            subtitle: "Soluciones de producción integrales",
+            overview: "Resumen de servicios de fabricación",
+            plastic: {
+                title: "Procesamiento avanzado de plásticos",
+                description: "Impresión 3D, mecanizado CNC, moldeo por inyección y moldeo por soplado de última generación para piezas plásticas de precisión.",
+                features: {
+                    feature1: "Impresión 3D",
+                    feature2: "Corte CNC",
+                    feature3: "Moldeo por inyección",
+                    feature4: "Moldeo por soplado"
+                }
+            },
+            metal: {
+                title: "Procesamiento profesional de metal",
+                description: "Planta metalmecánica completa con tornos CNC, estampado, soldadura y tratamiento de superficies.",
+                features: {
+                    feature1: "Tornos CNC",
+                    feature2: "Estampado de metal",
+                    feature3: "Soldadura profesional",
+                    feature4: "Tratamiento de superficies"
+                }
+            },
+            wood: {
+                title: "Procesamiento profesional de madera",
+                description: "Taller de carpintería completo que combina procesamiento CNC de tableros con oficio artesanal.",
+                features: {
+                    feature1: "Tableros CNC",
+                    feature2: "Corte de precisión",
+                    feature3: "Oficio artesanal",
+                    feature4: "Acabado de superficies"
+                }
+            },
+            service: {
+                title: "Servicio integral",
+                description: "Un servicio completo, desde el diseño y las muestras hasta la producción en serie y el envío, que elimina barreras de comunicación y reduce costos.",
+                features: {
+                    feature1: "Diseño y muestras",
+                    feature2: "Producción en serie",
+                    feature3: "Inspección de calidad",
+                    feature4: "Logística y envío"
+                }
+            }
+        },
+        whoWeServe: {
+            title: "A quién atendemos",
+            subtitle: "Su socio OEM/ODM de confianza en fabricación de muebles",
+            usBrands: "Marcas de muebles de EE. UU.",
+            usBrandsDesc: "Grandes marcas de muebles con presencia minorista en todo EE. UU.: entregamos calidad a gran escala.",
+            relocation: "Traslado de producción",
+            relocationDesc: "Empresas afectadas por aranceles de EE. UU. o que buscan diversificar su cadena de suministro: le ayudamos a trasladar su producción a Vietnam sin complicaciones.",
+            global: "Socios globales",
+            globalDesc: "Fabricantes de muebles de Vietnam, China, Japón y Corea: damos la bienvenida a proyectos ODM y alianzas de capacidad.",
+            startups: "Startups y empresas en crecimiento",
+            startupsDesc: "Marcas nuevas o con capacidad limitada: nuestro diseño ODM y fabricación OEM le permiten llegar antes al mercado."
+        },
+        craft: {
+            title: "Procesos y tecnología",
+            subtitle: "Cadena de producción completa, del desarrollo de moldes al ensamblaje final",
+            mold: { title: "Diseño y fabricación de moldes", desc: "Análisis DFM y de flujo de molde, con CNC de alta precisión, electroerosión y corte por hilo para lograr precisión micrométrica. Entrega en 30 a 60 días." },
+            metalPipe: { title: "Procesamiento de tubo metálico", desc: "Corte CNC, doblado 3D, estampado y soldadura avanzados para tubos redondos, cuadrados y a medida. 14 prensas (de 25 a 110 toneladas) con inspección integrada." },
+            sheetMetal: { title: "Procesamiento de lámina", desc: "Corte láser de alta precisión (±0,1 mm), plegado CNC de 4/6 ejes y diversos métodos de soldadura. Acero al carbono, acero inoxidable y aluminio de hasta 20 mm." },
+            panel: { title: "Procesamiento de tableros", desc: "Línea completa: corte CNC, enchapado de cantos (PUR) y perforado en seis caras, integrada con MES/ERP. Aglomerado, MDF, TFL y contrachapado." },
+            blowMolding: { title: "Moldeo por soplado", desc: "Extrusión-soplado de gran tonelaje para piezas huecas de gran tamaño. Materiales HDPE/PP, espesor de pared programable y superficies de muebles de tamaño completo en una sola pieza." },
+            injection: { title: "Moldeo por inyección", desc: "Máquinas de 120 a 1.250 toneladas con precisión servohidráulica. PP, ABS, nailon, PC y compuestos con fibra de vidrio. Vida útil de moldes superior a 500.000 ciclos." },
+            powderCoating: { title: "Pintura en polvo", desc: "Línea automatizada de 595 metros con pretratamiento de 21 etapas, brazos robóticos suizos para un recubrimiento uniforme, recuperación de polvo y producción 24/7." },
+            assembly: { title: "Ensamblaje y control de calidad", desc: "Tres líneas de ensamblaje semiautomáticas que integran componentes de metal, plástico y tablero. Estaciones guiadas por SOP con inspecciones en línea y finales." }
+        },
+        testing: {
+            title: "Pruebas rigurosas",
+            subtitle: "Compromiso con la calidad: normas internacionales y pruebas avanzadas protegen la calidad de sus productos",
+            lead: "Contamos con un laboratorio propio e independiente, equipado para realizar desde el análisis de materiales hasta pruebas de ciclo de vida, de modo que cada etapa, de la materia prima al envío, cumpla con las normas de seguridad y calidad más exigentes del mundo."
+        },
+        workplace: {
+            title: "Un entorno laboral amable",
+            subtitle: "En Top Performance Vietnam, nuestro equipo no es solo personal: es una gran familia.",
+            lead: "Nos esforzamos por crear un ambiente relajado y acogedor, donde cada persona se sienta tan cómoda y auténtica como en casa. Creemos que la tranquilidad conduce a un gran trabajo.",
+            compensation: "Remuneración competitiva",
+            compensationDesc: "Salarios y prestaciones que valoran de verdad su aporte.",
+            workLife: "Equilibrio entre trabajo y vida",
+            workLifeDesc: "Horarios razonables que respetan su tiempo personal.",
+            ethics: "Estándares éticos",
+            ethicsDesc: "Cumplimiento estricto de la legislación laboral internacional y tolerancia cero con el trabajo forzoso."
+        },
+        productTypes: {
+            title: "Categorías de productos",
+            subtitle: "Soluciones educativas, comerciales e industriales, listas para OEM y ODM",
+            educational: "Educativo",
+            educationalDesc: "Pupitres, sillas escolares y mesas modulares",
+            commercial: "Comercial",
+            commercialDesc: "Escritorios ejecutivos, escritorios de altura regulable, armarios y estanterías metálicas",
+            industrial: "Industrial y otros",
+            industrialDesc: "Tarimas sopladas, clips magnéticos, componentes plásticos y herramientas"
         }
     },
     vi: {
