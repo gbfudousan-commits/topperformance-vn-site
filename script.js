@@ -144,6 +144,37 @@ function switchLanguage(lang) {
     });
 }
 
+// 麵包屑結構化資料（BreadcrumbList JSON-LD）：依目前語系更新名稱與網址
+const BREADCRUMB_SECTIONS = [
+    { id: 'about', key: 'nav.about' },
+    { id: 'manufacturing', key: 'nav.capabilities' },
+    { id: 'quality', key: 'nav.quality' },
+    { id: 'products', key: 'nav.products' },
+    { id: 'contact', key: 'nav.contact' }
+];
+
+function updateBreadcrumbJsonLd(lang) {
+    const el = document.getElementById('breadcrumb-jsonld');
+    if (!el || !languages[lang]) return;
+    const langData = languages[lang];
+    const origin = 'https://topperformance-vn.com/';
+    const homeUrl = lang === 'en' ? origin : origin + '?lang=' + encodeURIComponent(lang);
+    const homeName = getNestedValue(langData, 'nav.home') || 'Home';
+    const graph = BREADCRUMB_SECTIONS.map(section => {
+        const name = getNestedValue(langData, section.key) || section.id;
+        return {
+            '@type': 'BreadcrumbList',
+            '@id': origin + '#breadcrumb-' + section.id,
+            'name': name,
+            'itemListElement': [
+                { '@type': 'ListItem', 'position': 1, 'name': homeName, 'item': homeUrl },
+                { '@type': 'ListItem', 'position': 2, 'name': name, 'item': homeUrl + '#' + section.id }
+            ]
+        };
+    });
+    el.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, null, 2);
+}
+
 function applyLanguage(lang) {
     if (!languages[lang]) return;
     const langData = languages[lang];
@@ -195,6 +226,7 @@ function applyLanguage(lang) {
         quoteError.removeAttribute('data-fs-active');
     }
 
+    updateBreadcrumbJsonLd(lang);
     updateThemeToggleLabel();
 }
 
