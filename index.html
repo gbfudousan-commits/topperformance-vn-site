@@ -78,6 +78,7 @@
     {
         "@context": "https://schema.org",
         "@type": "Organization",
+        "@id": "https://topperformance-vn.com/#organization",
         "name": "Top Performance Vietnam Co., Ltd.",
         "url": "https://topperformance-vn.com/",
         "logo": "https://topperformance-vn.com/company-logo.png",
@@ -102,6 +103,7 @@
         "parentOrganization": {
             "@type": "Organization",
             "name": "Tang Zhou Enterprise",
+            "alternateName": "唐洲企業",
             "address": {
                 "@type": "PostalAddress",
                 "addressCountry": "TW"
@@ -132,6 +134,18 @@
         "sameAs": [
             "https://topp.tw"
         ]
+    }
+    </script>
+    <!-- WebSite Structured Data (helps search engines show the site name) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://topperformance-vn.com/#website",
+        "name": "Top Performance Vietnam",
+        "url": "https://topperformance-vn.com/",
+        "inLanguage": ["en", "zh-TW", "vi", "fr", "es", "ja"],
+        "publisher": { "@id": "https://topperformance-vn.com/#organization" }
     }
     </script>
     <!-- Breadcrumb Structured Data (names/URLs localized by script.js updateBreadcrumbJsonLd) -->
