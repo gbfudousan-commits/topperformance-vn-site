@@ -143,7 +143,7 @@ const languages = {
             },
             address: {
                 title: "Company Address",
-                full: "Area A-CN-2, Quynh Giao Industrial cluster, Quynh Giao commune, Quynh Phu district, Thai Binh province 413760, Vietnam"
+                full: "Part of Lot CN-2, Area A, Quynh Giao Industrial Cluster, Minh Tho Commune, Hung Yen Province, Vietnam"
             },
             form: {
                 name: "Contact Name *",
@@ -163,7 +163,7 @@ const languages = {
         about: {
             title: "About Top Performance Vietnam",
             lead: "Heritage of expertise, rooted in Vietnam, serving the world.",
-            subtitle: "Top Performance Vietnam, established in 2024, is a wholly-owned subsidiary of Tang Zhou Enterprise in Taiwan. With over 39 years of furniture manufacturing expertise from our parent company, we have invested millions in a 70,000 sq.m vertically integrated manufacturing base in Thai Binh Province, Vietnam.",
+            subtitle: "Top Performance Vietnam, established in 2024, is a wholly-owned subsidiary of Tang Zhou Enterprise in Taiwan. With over 39 years of furniture manufacturing expertise from our parent company, we have invested millions in a 70,000 sq.m vertically integrated manufacturing base in Hung Yen Province, Vietnam.",
             partner: "We are more than a manufacturer—we are your strategic partner. By integrating Vietnam's supply chain advantages and tariff benefits, we deliver cost-effective, high-quality OEM/ODM services for global clients.",
                 capabilities: {
                     title: "Comprehensive Capabilities",
@@ -260,7 +260,7 @@ const languages = {
                 email: "Email:",
                 address: "Address:",
                 website: "Website:",
-                location: "Area A-CN-2, Quynh Giao Industrial cluster, Quynh Giao commune, Quynh Phu district, Thai Binh province 413760, Vietnam"
+                location: "Part of Lot CN-2, Area A, Quynh Giao Industrial Cluster, Minh Tho Commune, Hung Yen Province, Vietnam"
             },
         services: {
                 title: "Services",
@@ -530,7 +530,7 @@ const languages = {
             },
             address: {
                 title: "Adresse de l'entreprise",
-                full: "Area A-CN-2, Quynh Giao Industrial cluster, Quynh Giao commune, Quynh Phu district, Thai Binh province 413760, Vietnam"
+                full: "Part of Lot CN-2, Area A, Quynh Giao Industrial Cluster, Minh Tho Commune, Hung Yen Province, Vietnam"
             },
             form: {
                 name: "Nom du contact *",
@@ -550,7 +550,7 @@ const languages = {
         about: {
             title: "À propos de Top Performance Vietnam",
             lead: "Un savoir-faire hérité, ancré au Vietnam, au service du monde entier.",
-            subtitle: "Fondée en 2024, Top Performance Vietnam est une filiale à 100 % de Tang Zhou Enterprise (Taïwan). Forte des plus de 39 ans d'expertise de sa maison mère dans la fabrication de meubles, elle a investi plusieurs millions dans une base de production intégrée de 70 000 m² dans la province de Thai Binh, au Vietnam.",
+            subtitle: "Fondée en 2024, Top Performance Vietnam est une filiale à 100 % de Tang Zhou Enterprise (Taïwan). Forte des plus de 39 ans d'expertise de sa maison mère dans la fabrication de meubles, elle a investi plusieurs millions dans une base de production intégrée de 70 000 m² dans la province de Hung Yen, au Vietnam.",
             partner: "Plus qu'un fabricant, nous sommes votre partenaire stratégique. En combinant les atouts de la chaîne d'approvisionnement vietnamienne et ses avantages douaniers, nous offrons à nos clients internationaux des services OEM/ODM de haute qualité à coût maîtrisé.",
             capabilities: {
                 title: "Des capacités complètes",
@@ -647,7 +647,7 @@ const languages = {
                 email: "E-mail :",
                 address: "Adresse :",
                 website: "Site web :",
-                location: "Area A-CN-2, Quynh Giao Industrial cluster, Quynh Giao commune, Quynh Phu district, Thai Binh province 413760, Vietnam"
+                location: "Part of Lot CN-2, Area A, Quynh Giao Industrial Cluster, Minh Tho Commune, Hung Yen Province, Vietnam"
             },
             services: {
                 title: "Services",
@@ -914,7 +914,7 @@ const languages = {
             },
             address: {
                 title: "Dirección de la empresa",
-                full: "Area A-CN-2, Quynh Giao Industrial cluster, Quynh Giao commune, Quynh Phu district, Thai Binh province 413760, Vietnam"
+                full: "Part of Lot CN-2, Area A, Quynh Giao Industrial Cluster, Minh Tho Commune, Hung Yen Province, Vietnam"
             },
             form: {
                 name: "Nombre de contacto *",
@@ -934,7 +934,7 @@ const languages = {
         about: {
             title: "Acerca de Top Performance Vietnam",
             lead: "Experiencia heredada, con raíces en Vietnam, al servicio del mundo.",
-            subtitle: "Fundada en 2024, Top Performance Vietnam es una filial de propiedad total de Tang Zhou Enterprise (Taiwán). Con más de 39 años de experiencia de su empresa matriz en la fabricación de muebles, ha invertido millones en una base de producción integrada de 70.000 m² en la provincia de Thai Binh, Vietnam.",
+            subtitle: "Fundada en 2024, Top Performance Vietnam es una filial de propiedad total de Tang Zhou Enterprise (Taiwán). Con más de 39 años de experiencia de su empresa matriz en la fabricación de muebles, ha invertido millones en una base de producción integrada de 70.000 m² en la provincia de Hung Yen, Vietnam.",
             partner: "Somos más que un fabricante: somos su socio estratégico. Al integrar las ventajas de la cadena de suministro y los beneficios arancelarios de Vietnam, ofrecemos a clientes de todo el mundo servicios OEM/ODM de alta calidad y costos competitivos.",
             capabilities: {
                 title: "Capacidades integrales",
@@ -1031,7 +1031,7 @@ const languages = {
                 email: "Correo:",
                 address: "Dirección:",
                 website: "Sitio web:",
-                location: "Area A-CN-2, Quynh Giao Industrial cluster, Quynh Giao commune, Quynh Phu district, Thai Binh province 413760, Vietnam"
+                location: "Part of Lot CN-2, Area A, Quynh Giao Industrial Cluster, Minh Tho Commune, Hung Yen Province, Vietnam"
             },
             services: {
                 title: "Servicios",
@@ -1298,7 +1298,7 @@ const languages = {
             },
             address: {
                 title: "Địa chỉ công ty",
-                full: "Khu vực A-CN-2, Cụm công nghiệp Quỳnh Giao, Xã Quỳnh Giao, Huyện Quỳnh Phụ, Tỉnh Thái Bình 413760, Việt Nam"
+                full: "Một phần lô đất CN-2, khu A, cụm Công nghiệp Quỳnh Giao, xã Minh Thọ, tỉnh Hưng Yên, Việt Nam"
             },
             form: {
                 name: "Người liên hệ *",
@@ -1318,7 +1318,7 @@ const languages = {
         about: {
             title: "Về Top Performance Vietnam",
             lead: "Di sản chuyên môn, bắt rễ từ Việt Nam, phục vụ toàn cầu.",
-            subtitle: "Top Performance Vietnam, thành lập năm 2024, là công ty con sở hữu hoàn toàn của Tang Zhou Enterprise tại Đài Loan. Với hơn 39 năm kinh nghiệm sản xuất nội thất từ công ty mẹ, chúng tôi đã đầu tư hàng triệu USD vào cơ sở sản xuất tích hợp 70.000 m² tại tỉnh Thái Bình, Việt Nam.",
+            subtitle: "Top Performance Vietnam, thành lập năm 2024, là công ty con sở hữu hoàn toàn của Tang Zhou Enterprise tại Đài Loan. Với hơn 39 năm kinh nghiệm sản xuất nội thất từ công ty mẹ, chúng tôi đã đầu tư hàng triệu USD vào cơ sở sản xuất tích hợp 70.000 m² tại tỉnh Hưng Yên, Việt Nam.",
             partner: "Chúng tôi không chỉ là nhà sản xuất—chúng tôi là đối tác chiến lược của bạn. Bằng cách tích hợp lợi thế chuỗi cung ứng Việt Nam và ưu đãi thuế quan, chúng tôi cung cấp dịch vụ OEM/ODM chất lượng cao, hiệu quả chi phí cho khách hàng toàn cầu.",
             capabilities: {
                 title: "Năng lực toàn diện",
@@ -1465,7 +1465,7 @@ const languages = {
                 email: "Email:",
                 address: "Địa chỉ:",
                 website: "Website:",
-                location: "Khu vực A-CN-2, Cụm công nghiệp Quỳnh Giao, Xã Quỳnh Giao, Huyện Quỳnh Phụ, Tỉnh Thái Bình 413760, Việt Nam"
+                location: "Một phần lô đất CN-2, khu A, cụm Công nghiệp Quỳnh Giao, xã Minh Thọ, tỉnh Hưng Yên, Việt Nam"
             },
             services: {
                 title: "Dịch vụ",
@@ -1681,7 +1681,7 @@ const languages = {
             },
             "address": {
                 "title": "ที่อยู่บริษัท",
-                "full": "เขตอุตสาหกรรม Quynh Giao, อำเภอ Quynh Phu, จังหวัด Thai Binh, เวียดนาม - โซน A-CN-2"
+                "full": "ส่วนหนึ่งของแปลง CN-2 โซน A, คลัสเตอร์อุตสาหกรรม Quynh Giao, ตำบล Minh Tho, จังหวัด Hung Yen, เวียดนาม"
             },
             "form": {
                 "name": "ผู้ติดต่อ *",
@@ -1848,7 +1848,7 @@ const languages = {
                 "email": "อีเมล:",
                 "address": "ที่อยู่:",
                 "website": "เว็บไซต์:",
-                "location": "เขตอุตสาหกรรม Quynh Giao, อำเภอ Quynh Phu, จังหวัด Thai Binh, เวียดนาม - โซน A-CN-2"
+                "location": "ส่วนหนึ่งของแปลง CN-2 โซน A, คลัสเตอร์อุตสาหกรรม Quynh Giao, ตำบล Minh Tho, จังหวัด Hung Yen, เวียดนาม"
             },
             "services": {
                 "title": "บริการ",
@@ -2064,7 +2064,7 @@ const languages = {
                 },
                 address: {
                 title: "会社住所",
-                full: "ベトナム・タイビン省・クインフー県・クインガオ工業クラスター エリアA-CN-2, クインガオコミューン 413760"
+                full: "ベトナム・フンイエン省・ミントー社・クインガオ工業クラスター A区 CN-2区画の一部"
             },
             form: {
                 name: "担当者名 *",
@@ -2084,7 +2084,7 @@ const languages = {
         about: {
             title: "Top Performance Vietnamについて",
             lead: "専門技術の伝承、ベトナムに根ざし、世界にサービス",
-            subtitle: "Top Performance Vietnamは2024年設立の台湾唐州企業の完全子会社。親会社の39年以上の家具製造専門知識を活かし、ベトナムタイビン省に7万平方メートルの垂直統合製造拠点に数百万ドルを投資。",
+            subtitle: "Top Performance Vietnamは2024年設立の台湾唐州企業の完全子会社。親会社の39年以上の家具製造専門知識を活かし、ベトナムフンイエン省に7万平方メートルの垂直統合製造拠点に数百万ドルを投資。",
             partner: "私たちは単なる製造業者ではありません—戦略的パートナーです。ベトナムのサプライチェーン優位性と関税メリットを統合し、グローバルクライアントにコスト効率の高い高品質OEM/ODMサービスを提供。",
             capabilities: {
                 title: "包括的な能力",
@@ -2231,7 +2231,7 @@ const languages = {
                 email: "メール:",
                 address: "住所:",
                 website: "ウェブサイト:",
-                location: "ベトナム・タイビン省・クインフー県・クインガオ工業クラスター エリアA-CN-2, クインガオコミューン 413760"
+                location: "ベトナム・フンイエン省・ミントー社・クインガオ工業クラスター A区 CN-2区画の一部"
             },
             services: {
                 title: "サービス",
@@ -2447,7 +2447,7 @@ const languages = {
             },
             address: {
                 title: "회사 주소",
-                full: "베트남 타이빈성 퀸푸군 퀸지아오 공업클러스터 A-CN-2 구역, 퀸지아오코뮌 413760"
+                full: "베트남 흥옌성 민토사 퀸지아오 공업클러스터 A구역 CN-2 부지 일부"
             },
             form: {
                 name: "담당자 *",
@@ -2467,7 +2467,7 @@ const languages = {
         about: {
             title: "Top Performance Vietnam 소개",
             lead: "전문 지식의 유산, 베트남에 뿌리를 두고 세계에 서비스",
-            subtitle: "Top Performance Vietnam은 2024년 설립된 대만 Tang Zhou Enterprise의 완전 자회사입니다. 모회사의 39년 이상 가구 제조 전문 지식을 바탕으로 베트남 타이빈성에 70,000㎡ 규모의 수직 통합 제조 기지에 수백만 달러를 투자했습니다.",
+            subtitle: "Top Performance Vietnam은 2024년 설립된 대만 Tang Zhou Enterprise의 완전 자회사입니다. 모회사의 39년 이상 가구 제조 전문 지식을 바탕으로 베트남 흥옌성에 70,000㎡ 규모의 수직 통합 제조 기지에 수백만 달러를 투자했습니다.",
             partner: "우리는 단순한 제조업체가 아닙니다—전략적 파트너입니다. 베트남의 공급망 이점과 관세 혜택을 통합하여 글로벌 고객에게 비용 효율적이고 고품질의 OEM/ODM 서비스를 제공합니다.",
                 capabilities: {
                 title: "포괄적인 역량",
@@ -2614,7 +2614,7 @@ const languages = {
                 email: "이메일:",
                 address: "주소:",
                 website: "웹사이트:",
-                location: "베트남 타이빈성 퀸푸군 퀸지아오 공업클러스터 A-CN-2 구역, 퀸지아오코뮌 413760"
+                location: "베트남 흥옌성 민토사 퀸지아오 공업클러스터 A구역 CN-2 부지 일부"
             },
         services: {
                 title: "서비스",
@@ -2830,7 +2830,7 @@ const languages = {
             },
             address: {
                 title: "公司地址",
-                full: "越南太平省琼附县琼教乡琼教工业区-区域A-CN-2, 413760"
+                full: "越南兴安省明寿社琼交工业群A区CN2块地一部分"
             },
             form: {
                 name: "联系人 *",
@@ -2850,7 +2850,7 @@ const languages = {
         about: {
             title: "关于Top Performance Vietnam",
             lead: "传承专业，立足越南，放眼全球",
-            subtitle: "Top Performance Vietnam成立于2024年，是台湾唐洲企业的全资子公司。我们凭借母公司超过39年的家具制造经验，在越南太平省投资千万美元，建立了70,000平方米的垂直整合制造基地。",
+            subtitle: "Top Performance Vietnam成立于2024年，是台湾唐洲企业的全资子公司。我们凭借母公司超过39年的家具制造经验，在越南兴安省投资千万美元，建立了70,000平方米的垂直整合制造基地。",
             partner: "我们不仅仅是制造商，更是客户的战略伙伴。通过整合越南在地的供应链优势与关税利益，我们为全球客户提供兼具成本效益与高品质的OEM/ODM服务。",
             capabilities: {
                 title: "综合能力",
@@ -2997,7 +2997,7 @@ const languages = {
                 email: "邮箱:",
                 address: "地址:",
                 website: "网站:",
-                location: "越南太平省琼附县琼教乡琼教工业区-区域A-CN-2, 413760"
+                location: "越南兴安省明寿社琼交工业群A区CN2块地一部分"
             },
             services: {
                 title: "服务",
@@ -3213,7 +3213,7 @@ const languages = {
                 },
                 address: {
                     title: "公司地址",
-                full: "越南太平省瓊附縣瓊教鄉瓊教工業區-區域A-CN-2"
+                full: "越南興安省明壽社瓊交工業群A區CN2塊地一部分"
             },
             form: {
                 name: "聯絡人 *",
@@ -3233,7 +3233,7 @@ const languages = {
         about: {
             title: "關於Top Performance Vietnam",
             lead: "傳承專業，立足越南，放眼全球",
-            subtitle: "Top Performance Vietnam 成立於2024年，是台灣唐洲企業旗下的全資子公司。我們挾帶母公司超過39年的家具製造經驗，在越南太平省投資千萬美元，建立了一座70,000平方米的垂直整合製造基地。",
+            subtitle: "Top Performance Vietnam 成立於2024年，是台灣唐洲企業旗下的全資子公司。我們挾帶母公司超過39年的家具製造經驗，在越南興安省投資千萬美元，建立了一座70,000平方米的垂直整合製造基地。",
             partner: "我們不僅僅是製造商，更是客戶的策略夥伴。透過整合越南在地的供應鏈優勢與關稅利益，我們為全球客戶提供兼具成本效益與高品質的OEM/ODM服務。",
             capabilities: {
                 title: "綜合能力",
@@ -3380,7 +3380,7 @@ const languages = {
                 email: "郵箱:",
                 address: "地址:",
                 website: "網站:",
-                location: "越南太平省瓊附縣瓊教鄉瓊教工業區-區域A-CN-2"
+                location: "越南興安省明壽社瓊交工業群A區CN2塊地一部分"
             },
             services: {
                 title: "服務",
