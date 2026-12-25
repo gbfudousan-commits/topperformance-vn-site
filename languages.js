@@ -163,7 +163,7 @@ const languages = {
         about: {
             title: "About Top Performance Vietnam",
             lead: "Heritage of expertise, rooted in Vietnam, serving the world.",
-            subtitle: "Top Performance Vietnam, established in 2024, is a wholly-owned subsidiary of Tang Zhou Enterprise in Taiwan. With over 39 years of furniture manufacturing expertise from our parent company, we have invested millions in a 70,000 sq.m vertically integrated manufacturing base in Hung Yen Province, Vietnam.",
+            subtitle: "Top Performance Vietnam, established in 2024, is a wholly-owned subsidiary of Tang Zhou Enterprise in Taiwan. With over 39 years of furniture manufacturing expertise from our parent company, we have invested millions in a vertically integrated manufacturing base with 49,000 sq.m of land and 85,000 sq.m of factory floor space in Hung Yen Province, Vietnam.",
             partner: "We are more than a manufacturer—we are your strategic partner. By integrating Vietnam's supply chain advantages and tariff benefits, we deliver cost-effective, high-quality OEM/ODM services for global clients.",
                 capabilities: {
                     title: "Comprehensive Capabilities",
@@ -550,7 +550,7 @@ const languages = {
         about: {
             title: "À propos de Top Performance Vietnam",
             lead: "Un savoir-faire hérité, ancré au Vietnam, au service du monde entier.",
-            subtitle: "Fondée en 2024, Top Performance Vietnam est une filiale à 100 % de Tang Zhou Enterprise (Taïwan). Forte des plus de 39 ans d'expertise de sa maison mère dans la fabrication de meubles, elle a investi plusieurs millions dans une base de production intégrée de 70 000 m² dans la province de Hung Yen, au Vietnam.",
+            subtitle: "Fondée en 2024, Top Performance Vietnam est une filiale à 100 % de Tang Zhou Enterprise (Taïwan). Forte des plus de 39 ans d'expertise de sa maison mère dans la fabrication de meubles, elle a investi plusieurs millions dans une base de production intégrée (terrain de 49 000 m², 85 000 m² d'ateliers) dans la province de Hung Yen, au Vietnam.",
             partner: "Plus qu'un fabricant, nous sommes votre partenaire stratégique. En combinant les atouts de la chaîne d'approvisionnement vietnamienne et ses avantages douaniers, nous offrons à nos clients internationaux des services OEM/ODM de haute qualité à coût maîtrisé.",
             capabilities: {
                 title: "Des capacités complètes",
@@ -934,7 +934,7 @@ const languages = {
         about: {
             title: "Acerca de Top Performance Vietnam",
             lead: "Experiencia heredada, con raíces en Vietnam, al servicio del mundo.",
-            subtitle: "Fundada en 2024, Top Performance Vietnam es una filial de propiedad total de Tang Zhou Enterprise (Taiwán). Con más de 39 años de experiencia de su empresa matriz en la fabricación de muebles, ha invertido millones en una base de producción integrada de 70.000 m² en la provincia de Hung Yen, Vietnam.",
+            subtitle: "Fundada en 2024, Top Performance Vietnam es una filial de propiedad total de Tang Zhou Enterprise (Taiwán). Con más de 39 años de experiencia de su empresa matriz en la fabricación de muebles, ha invertido millones en una base de producción integrada (terreno de 49.000 m² y 85.000 m² de naves de fabricación) en la provincia de Hung Yen, Vietnam.",
             partner: "Somos más que un fabricante: somos su socio estratégico. Al integrar las ventajas de la cadena de suministro y los beneficios arancelarios de Vietnam, ofrecemos a clientes de todo el mundo servicios OEM/ODM de alta calidad y costos competitivos.",
             capabilities: {
                 title: "Capacidades integrales",
@@ -1318,7 +1318,7 @@ const languages = {
         about: {
             title: "Về Top Performance Vietnam",
             lead: "Di sản chuyên môn, bắt rễ từ Việt Nam, phục vụ toàn cầu.",
-            subtitle: "Top Performance Vietnam, thành lập năm 2024, là công ty con sở hữu hoàn toàn của Tang Zhou Enterprise tại Đài Loan. Với hơn 39 năm kinh nghiệm sản xuất nội thất từ công ty mẹ, chúng tôi đã đầu tư hàng triệu USD vào cơ sở sản xuất tích hợp 70.000 m² tại tỉnh Hưng Yên, Việt Nam.",
+            subtitle: "Top Performance Vietnam, thành lập năm 2024, là công ty con sở hữu hoàn toàn của Tang Zhou Enterprise tại Đài Loan. Với hơn 39 năm kinh nghiệm sản xuất nội thất từ công ty mẹ, chúng tôi đã đầu tư hàng triệu USD vào cơ sở sản xuất tích hợp (diện tích đất 49.000 m², diện tích nhà xưởng 85.000 m²) tại tỉnh Hưng Yên, Việt Nam.",
             partner: "Chúng tôi không chỉ là nhà sản xuất—chúng tôi là đối tác chiến lược của bạn. Bằng cách tích hợp lợi thế chuỗi cung ứng Việt Nam và ưu đãi thuế quan, chúng tôi cung cấp dịch vụ OEM/ODM chất lượng cao, hiệu quả chi phí cho khách hàng toàn cầu.",
             capabilities: {
                 title: "Năng lực toàn diện",
@@ -1701,7 +1701,7 @@ const languages = {
         "about": {
             "title": "เกี่ยวกับ Top Performance Vietnam",
             "lead": "มรดกแห่งความเชี่ยวชาญ ถิ่นฐานในเวียดนาม บริการทั่วโลก",
-            "subtitle": "Top Performance Vietnam ก่อตั้งเมื่อปี 2024 เป็นบริษัทย่อยของ Tang Zhou Enterprise ในไต้หวัน ด้วยความเชี่ยวชาญการผลิตเฟอร์นิเจอร์กว่า 39 ปีจากบริษัทแม่ เราได้ลงทุนหลายล้านในฐานการผลิตแบบบูรณาการแนวดิ่ง 70,000 ตร.ม. ที่จังหวัดไทบิงห์ เวียดนาม",
+            "subtitle": "Top Performance Vietnam ก่อตั้งเมื่อปี 2024 เป็นบริษัทย่อยของ Tang Zhou Enterprise ในไต้หวัน ด้วยความเชี่ยวชาญการผลิตเฟอร์นิเจอร์กว่า 39 ปีจากบริษัทแม่ เราได้ลงทุนหลายล้านในฐานการผลิตแบบบูรณาการแนวดิ่ง (พื้นที่ดิน 49,000 ตร.ม. พื้นที่โรงงาน 85,000 ตร.ม.) ที่จังหวัด Hung Yen เวียดนาม",
             "partner": "เราไม่ใช่แค่ผู้ผลิต—เราเป็นพันธมิตรเชิงกลยุทธ์ของคุณ โดยการผสานข้อได้เปรียบซัพพลายเชนเวียดนามและสิทธิประโยชน์ทางภาษี เรามอบบริการ OEM/ODM ที่มีประสิทธิภาพด้านต้นทุนและคุณภาพสูงสำหรับลูกค้าทั่วโลก",
             "capabilities": {
                 "title": "ศักยภาพครบวงจร",
@@ -2084,7 +2084,7 @@ const languages = {
         about: {
             title: "Top Performance Vietnamについて",
             lead: "専門技術の伝承、ベトナムに根ざし、世界にサービス",
-            subtitle: "Top Performance Vietnamは2024年設立の台湾唐州企業の完全子会社。親会社の39年以上の家具製造専門知識を活かし、ベトナムフンイエン省に7万平方メートルの垂直統合製造拠点に数百万ドルを投資。",
+            subtitle: "Top Performance Vietnamは2024年設立の台湾唐州企業の完全子会社。親会社の39年以上の家具製造専門知識を活かし、ベトナムフンイエン省に敷地面積4万9,000平方メートル、工場延床面積8万5,000平方メートルの垂直統合製造拠点に数百万ドルを投資。",
             partner: "私たちは単なる製造業者ではありません—戦略的パートナーです。ベトナムのサプライチェーン優位性と関税メリットを統合し、グローバルクライアントにコスト効率の高い高品質OEM/ODMサービスを提供。",
             capabilities: {
                 title: "包括的な能力",
@@ -2467,7 +2467,7 @@ const languages = {
         about: {
             title: "Top Performance Vietnam 소개",
             lead: "전문 지식의 유산, 베트남에 뿌리를 두고 세계에 서비스",
-            subtitle: "Top Performance Vietnam은 2024년 설립된 대만 Tang Zhou Enterprise의 완전 자회사입니다. 모회사의 39년 이상 가구 제조 전문 지식을 바탕으로 베트남 흥옌성에 70,000㎡ 규모의 수직 통합 제조 기지에 수백만 달러를 투자했습니다.",
+            subtitle: "Top Performance Vietnam은 2024년 설립된 대만 Tang Zhou Enterprise의 완전 자회사입니다. 모회사의 39년 이상 가구 제조 전문 지식을 바탕으로 베트남 흥옌성에 부지 49,000㎡, 공장 면적 85,000㎡ 규모의 수직 통합 제조 기지에 수백만 달러를 투자했습니다.",
             partner: "우리는 단순한 제조업체가 아닙니다—전략적 파트너입니다. 베트남의 공급망 이점과 관세 혜택을 통합하여 글로벌 고객에게 비용 효율적이고 고품질의 OEM/ODM 서비스를 제공합니다.",
                 capabilities: {
                 title: "포괄적인 역량",
@@ -2850,7 +2850,7 @@ const languages = {
         about: {
             title: "关于Top Performance Vietnam",
             lead: "传承专业，立足越南，放眼全球",
-            subtitle: "Top Performance Vietnam成立于2024年，是台湾唐洲企业的全资子公司。我们凭借母公司超过39年的家具制造经验，在越南兴安省投资千万美元，建立了70,000平方米的垂直整合制造基地。",
+            subtitle: "Top Performance Vietnam成立于2024年，是台湾唐洲企业的全资子公司。我们凭借母公司超过39年的家具制造经验，在越南兴安省投资千万美元，建立了土地面积49,000平方米、厂房面积85,000平方米的垂直整合制造基地。",
             partner: "我们不仅仅是制造商，更是客户的战略伙伴。通过整合越南在地的供应链优势与关税利益，我们为全球客户提供兼具成本效益与高品质的OEM/ODM服务。",
             capabilities: {
                 title: "综合能力",
@@ -3233,7 +3233,7 @@ const languages = {
         about: {
             title: "關於Top Performance Vietnam",
             lead: "傳承專業，立足越南，放眼全球",
-            subtitle: "Top Performance Vietnam 成立於2024年，是台灣唐洲企業旗下的全資子公司。我們挾帶母公司超過39年的家具製造經驗，在越南興安省投資千萬美元，建立了一座70,000平方米的垂直整合製造基地。",
+            subtitle: "Top Performance Vietnam 成立於2024年，是台灣唐洲企業旗下的全資子公司。我們挾帶母公司超過39年的家具製造經驗，在越南興安省投資千萬美元，建立了一座土地面積49,000平方米、廠房面積85,000平方米的垂直整合製造基地。",
             partner: "我們不僅僅是製造商，更是客戶的策略夥伴。透過整合越南在地的供應鏈優勢與關稅利益，我們為全球客戶提供兼具成本效益與高品質的OEM/ODM服務。",
             capabilities: {
                 title: "綜合能力",
