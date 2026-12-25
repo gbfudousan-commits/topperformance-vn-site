@@ -24,7 +24,7 @@ const languages = {
         },
         hero: {
             title: "Your Trusted OEM/ODM Partner<br>for Furniture Manufacturing",
-            subtitle: "Top Performance Vietnam combines 39+ years of expertise with Vietnam's tariff advantages. We serve US furniture brands, companies relocating from China, and global partners—delivering cost-effective, high-quality OEM/ODM solutions.",
+            subtitle: "Top Performance Vietnam combines 40+ years of expertise with Vietnam's tariff advantages. We serve US furniture brands, companies relocating from China, and global partners—delivering cost-effective, high-quality OEM/ODM solutions.",
             learnMore: "Learn More",
             contactUs: "Contact Us",
             stats: {
@@ -111,7 +111,7 @@ const languages = {
                 title: "From Design to Mass Production, We Bring It to Life",
                 lead: "Share your product requirements and our team will provide a tailored OEM/ODM proposal.",
                 highlight1: "OEM & ODM One-Stop",
-                highlight2: "39+ Years Manufacturing Heritage",
+                highlight2: "40+ Years Manufacturing Heritage",
                 highlight3: "Vietnam Production Advantage",
                 emailButton: "Email growth@topperform.com",
                 responseNote: "We typically respond within 1–2 business days.",
@@ -163,7 +163,7 @@ const languages = {
         about: {
             title: "About Top Performance Vietnam",
             lead: "Heritage of expertise, rooted in Vietnam, serving the world.",
-            subtitle: "Top Performance Vietnam, established in 2024, is a wholly-owned subsidiary of Tang Zhou Enterprise in Taiwan. With over 39 years of furniture manufacturing expertise from our parent company, we have invested millions in a vertically integrated manufacturing base with 49,000 sq.m of land and 85,000 sq.m of factory floor space in Hung Yen Province, Vietnam.",
+            subtitle: "Top Performance Vietnam, established in 2024, is a wholly-owned subsidiary of Tang Zhou Enterprise in Taiwan. With over 40 years of furniture manufacturing expertise from our parent company, we have invested millions in a vertically integrated manufacturing base with 49,000 sq.m of land and 85,000 sq.m of factory floor space in Hung Yen Province, Vietnam.",
             partner: "We are more than a manufacturer—we are your strategic partner. By integrating Vietnam's supply chain advantages and tariff benefits, we deliver cost-effective, high-quality OEM/ODM services for global clients.",
                 capabilities: {
                     title: "Comprehensive Capabilities",
@@ -411,7 +411,7 @@ const languages = {
         },
         hero: {
             title: "Votre partenaire OEM/ODM de confiance<br>pour la fabrication de meubles",
-            subtitle: "Top Performance Vietnam allie plus de 39 ans d'expertise aux avantages douaniers du Vietnam. Nous servons les marques de meubles américaines, les entreprises qui délocalisent leur production depuis la Chine et nos partenaires du monde entier, avec des solutions OEM/ODM de haute qualité à coût maîtrisé.",
+            subtitle: "Top Performance Vietnam allie plus de 40 ans d'expertise aux avantages douaniers du Vietnam. Nous servons les marques de meubles américaines, les entreprises qui délocalisent leur production depuis la Chine et nos partenaires du monde entier, avec des solutions OEM/ODM de haute qualité à coût maîtrisé.",
             learnMore: "En savoir plus",
             contactUs: "Nous contacter",
             stats: {
@@ -498,7 +498,7 @@ const languages = {
                 title: "De la conception à la production en série, nous donnons vie à vos projets",
                 lead: "Décrivez-nous votre produit et notre équipe vous proposera une solution OEM/ODM sur mesure.",
                 highlight1: "OEM et ODM clés en main",
-                highlight2: "Plus de 39 ans d'expérience industrielle",
+                highlight2: "Plus de 40 ans d'expérience industrielle",
                 highlight3: "L'avantage de la production au Vietnam",
                 emailButton: "Écrire à growth@topperform.com",
                 responseNote: "Nous répondons généralement sous 1 à 2 jours ouvrés.",
@@ -550,7 +550,7 @@ const languages = {
         about: {
             title: "À propos de Top Performance Vietnam",
             lead: "Un savoir-faire hérité, ancré au Vietnam, au service du monde entier.",
-            subtitle: "Fondée en 2024, Top Performance Vietnam est une filiale à 100 % de Tang Zhou Enterprise (Taïwan). Forte des plus de 39 ans d'expertise de sa maison mère dans la fabrication de meubles, elle a investi plusieurs millions dans une base de production intégrée (terrain de 49 000 m², 85 000 m² d'ateliers) dans la province de Hung Yen, au Vietnam.",
+            subtitle: "Fondée en 2024, Top Performance Vietnam est une filiale à 100 % de Tang Zhou Enterprise (Taïwan). Forte des plus de 40 ans d'expertise de sa maison mère dans la fabrication de meubles, elle a investi plusieurs millions dans une base de production intégrée (terrain de 49 000 m², 85 000 m² d'ateliers) dans la province de Hung Yen, au Vietnam.",
             partner: "Plus qu'un fabricant, nous sommes votre partenaire stratégique. En combinant les atouts de la chaîne d'approvisionnement vietnamienne et ses avantages douaniers, nous offrons à nos clients internationaux des services OEM/ODM de haute qualité à coût maîtrisé.",
             capabilities: {
                 title: "Des capacités complètes",
@@ -795,7 +795,7 @@ const languages = {
         },
         hero: {
             title: "Su socio OEM/ODM de confianza<br>en fabricación de muebles",
-            subtitle: "Top Performance Vietnam combina más de 39 años de experiencia con las ventajas arancelarias de Vietnam. Atendemos a marcas de muebles de EE. UU., a empresas que trasladan su producción desde China y a socios de todo el mundo, con soluciones OEM/ODM de alta calidad y costos competitivos.",
+            subtitle: "Top Performance Vietnam combina más de 40 años de experiencia con las ventajas arancelarias de Vietnam. Atendemos a marcas de muebles de EE. UU., a empresas que trasladan su producción desde China y a socios de todo el mundo, con soluciones OEM/ODM de alta calidad y costos competitivos.",
             learnMore: "Más información",
             contactUs: "Contáctenos",
             stats: {
@@ -882,7 +882,7 @@ const languages = {
                 title: "Del diseño a la producción en serie, hacemos realidad su proyecto",
                 lead: "Cuéntenos qué necesita y nuestro equipo le preparará una propuesta OEM/ODM a la medida.",
                 highlight1: "OEM y ODM integral",
-                highlight2: "Más de 39 años de experiencia en fabricación",
+                highlight2: "Más de 40 años de experiencia en fabricación",
                 highlight3: "La ventaja de producir en Vietnam",
                 emailButton: "Escribir a growth@topperform.com",
                 responseNote: "Normalmente respondemos en 1 a 2 días hábiles.",
@@ -934,7 +934,7 @@ const languages = {
         about: {
             title: "Acerca de Top Performance Vietnam",
             lead: "Experiencia heredada, con raíces en Vietnam, al servicio del mundo.",
-            subtitle: "Fundada en 2024, Top Performance Vietnam es una filial de propiedad total de Tang Zhou Enterprise (Taiwán). Con más de 39 años de experiencia de su empresa matriz en la fabricación de muebles, ha invertido millones en una base de producción integrada (terreno de 49.000 m² y 85.000 m² de naves de fabricación) en la provincia de Hung Yen, Vietnam.",
+            subtitle: "Fundada en 2024, Top Performance Vietnam es una filial de propiedad total de Tang Zhou Enterprise (Taiwán). Con más de 40 años de experiencia de su empresa matriz en la fabricación de muebles, ha invertido millones en una base de producción integrada (terreno de 49.000 m² y 85.000 m² de naves de fabricación) en la provincia de Hung Yen, Vietnam.",
             partner: "Somos más que un fabricante: somos su socio estratégico. Al integrar las ventajas de la cadena de suministro y los beneficios arancelarios de Vietnam, ofrecemos a clientes de todo el mundo servicios OEM/ODM de alta calidad y costos competitivos.",
             capabilities: {
                 title: "Capacidades integrales",
@@ -1179,7 +1179,7 @@ const languages = {
         },
         hero: {
             title: "Dẫn đầu sản xuất nội thất<br>Xuất sắc từ Việt Nam",
-            subtitle: "Top Performance Vietnam Co., Ltd. cung cấp các giải pháp OEM/ODM đẳng cấp thế giới với 39 năm kinh nghiệm, công nghệ tiên tiến và dịch vụ toàn diện cho khách hàng toàn cầu.",
+            subtitle: "Top Performance Vietnam Co., Ltd. cung cấp các giải pháp OEM/ODM đẳng cấp thế giới với 40 năm kinh nghiệm, công nghệ tiên tiến và dịch vụ toàn diện cho khách hàng toàn cầu.",
             learnMore: "Tìm hiểu thêm",
             contactUs: "Liên hệ",
             stats: {
@@ -1266,7 +1266,7 @@ const languages = {
                 title: "Từ thiết kế đến sản xuất hàng loạt, chúng tôi hiện thực hóa cho bạn",
                 lead: "Chia sẻ yêu cầu sản phẩm và đội ngũ của chúng tôi sẽ đề xuất giải pháp OEM/ODM phù hợp.",
                 highlight1: "OEM & ODM trọn gói",
-                highlight2: "39+ năm kinh nghiệm sản xuất",
+                highlight2: "40+ năm kinh nghiệm sản xuất",
                 highlight3: "Lợi thế sản xuất tại Việt Nam",
                 emailButton: "Email growth@topperform.com",
                 responseNote: "Chúng tôi thường phản hồi trong 1–2 ngày làm việc.",
@@ -1318,7 +1318,7 @@ const languages = {
         about: {
             title: "Về Top Performance Vietnam",
             lead: "Di sản chuyên môn, bắt rễ từ Việt Nam, phục vụ toàn cầu.",
-            subtitle: "Top Performance Vietnam, thành lập năm 2024, là công ty con sở hữu hoàn toàn của Tang Zhou Enterprise tại Đài Loan. Với hơn 39 năm kinh nghiệm sản xuất nội thất từ công ty mẹ, chúng tôi đã đầu tư hàng triệu USD vào cơ sở sản xuất tích hợp (diện tích đất 49.000 m², diện tích nhà xưởng 85.000 m²) tại tỉnh Hưng Yên, Việt Nam.",
+            subtitle: "Top Performance Vietnam, thành lập năm 2024, là công ty con sở hữu hoàn toàn của Tang Zhou Enterprise tại Đài Loan. Với hơn 40 năm kinh nghiệm sản xuất nội thất từ công ty mẹ, chúng tôi đã đầu tư hàng triệu USD vào cơ sở sản xuất tích hợp (diện tích đất 49.000 m², diện tích nhà xưởng 85.000 m²) tại tỉnh Hưng Yên, Việt Nam.",
             partner: "Chúng tôi không chỉ là nhà sản xuất—chúng tôi là đối tác chiến lược của bạn. Bằng cách tích hợp lợi thế chuỗi cung ứng Việt Nam và ưu đãi thuế quan, chúng tôi cung cấp dịch vụ OEM/ODM chất lượng cao, hiệu quả chi phí cho khách hàng toàn cầu.",
             capabilities: {
                 title: "Năng lực toàn diện",
@@ -1562,7 +1562,7 @@ const languages = {
         },
         "hero": {
             "title": "ผลิตในเวียดนาม<br>นำคุณภาพเฟอร์นิเจอร์ที่ยอดเยี่ยม",
-            "subtitle": "บริษัท ท็อปเพอร์ฟอร์แมนซ์ เวียดนาม จำกัด ด้วยประสบการณ์กว่า 39 ปี เทคโนโลยีล้ำสมัย และบริการครบวงจรแบบวันสต็อปโซลูชัน มอบการแก้ปัญหา OEM/ODM ระดับโลกแก่ลูกค้าทั่วโลก",
+            "subtitle": "บริษัท ท็อปเพอร์ฟอร์แมนซ์ เวียดนาม จำกัด ด้วยประสบการณ์กว่า 40 ปี เทคโนโลยีล้ำสมัย และบริการครบวงจรแบบวันสต็อปโซลูชัน มอบการแก้ปัญหา OEM/ODM ระดับโลกแก่ลูกค้าทั่วโลก",
             "learnMore": "เรียนรู้เพิ่มเติม",
             "contactUs": "ติดต่อเรา",
             "stats": {
@@ -1649,7 +1649,7 @@ const languages = {
                 "title": "ตั้งแต่การออกแบบจนถึงการผลิต เราทำให้เป็นจริงให้คุณ",
                 "lead": "แชร์ความต้องการด้านผลิตภัณฑ์ ทีมงานของเราจะเสนอแนวทาง OEM/ODM ที่เหมาะสม",
                 "highlight1": "OEM & ODM ครบวงจร",
-                "highlight2": "ประสบการณ์การผลิตกว่า 39 ปี",
+                "highlight2": "ประสบการณ์การผลิตกว่า 40 ปี",
                 "highlight3": "ข้อได้เปรียบการผลิตในเวียดนาม",
                 "emailButton": "อีเมล growth@topperform.com",
                 "responseNote": "เรามักตอบกลับภายใน 1–2 วันทำการ",
@@ -1701,7 +1701,7 @@ const languages = {
         "about": {
             "title": "เกี่ยวกับ Top Performance Vietnam",
             "lead": "มรดกแห่งความเชี่ยวชาญ ถิ่นฐานในเวียดนาม บริการทั่วโลก",
-            "subtitle": "Top Performance Vietnam ก่อตั้งเมื่อปี 2024 เป็นบริษัทย่อยของ Tang Zhou Enterprise ในไต้หวัน ด้วยความเชี่ยวชาญการผลิตเฟอร์นิเจอร์กว่า 39 ปีจากบริษัทแม่ เราได้ลงทุนหลายล้านในฐานการผลิตแบบบูรณาการแนวดิ่ง (พื้นที่ดิน 49,000 ตร.ม. พื้นที่โรงงาน 85,000 ตร.ม.) ที่จังหวัด Hung Yen เวียดนาม",
+            "subtitle": "Top Performance Vietnam ก่อตั้งเมื่อปี 2024 เป็นบริษัทย่อยของ Tang Zhou Enterprise ในไต้หวัน ด้วยความเชี่ยวชาญการผลิตเฟอร์นิเจอร์กว่า 40 ปีจากบริษัทแม่ เราได้ลงทุนหลายล้านในฐานการผลิตแบบบูรณาการแนวดิ่ง (พื้นที่ดิน 49,000 ตร.ม. พื้นที่โรงงาน 85,000 ตร.ม.) ที่จังหวัด Hung Yen เวียดนาม",
             "partner": "เราไม่ใช่แค่ผู้ผลิต—เราเป็นพันธมิตรเชิงกลยุทธ์ของคุณ โดยการผสานข้อได้เปรียบซัพพลายเชนเวียดนามและสิทธิประโยชน์ทางภาษี เรามอบบริการ OEM/ODM ที่มีประสิทธิภาพด้านต้นทุนและคุณภาพสูงสำหรับลูกค้าทั่วโลก",
             "capabilities": {
                 "title": "ศักยภาพครบวงจร",
@@ -1945,7 +1945,7 @@ const languages = {
         },
         hero: {
             title: "ベトナムから世界へ<br>家具製造の卓越性",
-            subtitle: "トップパフォーマンスベトナム株式会社は、39年の専門知識、最先端技術、包括的なワンストップサービスで、世界クラスのOEM/ODMソリューションを世界のクライアントに提供します。",
+            subtitle: "トップパフォーマンスベトナム株式会社は、40年の専門知識、最先端技術、包括的なワンストップサービスで、世界クラスのOEM/ODMソリューションを世界のクライアントに提供します。",
             learnMore: "詳細を見る",
             contactUs: "お問い合わせ",
             stats: {
@@ -2032,7 +2032,7 @@ const languages = {
                 title: "設計から量産まで、私たちが実現します",
                 lead: "製品要件をお聞かせください。OEM/ODMの最適な提案をいたします。",
                 highlight1: "OEM・ODMワンストップ",
-                highlight2: "39年以上の製造実績",
+                highlight2: "40年以上の製造実績",
                 highlight3: "ベトナム生産の優位性",
                 emailButton: "growth@topperform.com へメール",
                 responseNote: "通常1〜2営業日以内にご返信いたします。",
@@ -2084,7 +2084,7 @@ const languages = {
         about: {
             title: "Top Performance Vietnamについて",
             lead: "専門技術の伝承、ベトナムに根ざし、世界にサービス",
-            subtitle: "Top Performance Vietnamは2024年設立の台湾唐州企業の完全子会社。親会社の39年以上の家具製造専門知識を活かし、ベトナムフンイエン省に敷地面積4万9,000平方メートル、工場延床面積8万5,000平方メートルの垂直統合製造拠点に数百万ドルを投資。",
+            subtitle: "Top Performance Vietnamは2024年設立の台湾唐州企業の完全子会社。親会社の40年以上の家具製造専門知識を活かし、ベトナムフンイエン省に敷地面積4万9,000平方メートル、工場延床面積8万5,000平方メートルの垂直統合製造拠点に数百万ドルを投資。",
             partner: "私たちは単なる製造業者ではありません—戦略的パートナーです。ベトナムのサプライチェーン優位性と関税メリットを統合し、グローバルクライアントにコスト効率の高い高品質OEM/ODMサービスを提供。",
             capabilities: {
                 title: "包括的な能力",
@@ -2328,7 +2328,7 @@ const languages = {
         },
         hero: {
             title: "베트남에서 세계로<br>가구 제조의 우수성",
-            subtitle: "Top Performance Vietnam Co., Ltd.는 39년의 전문성, 최첨단 기술, 포괄적인 원스톱 서비스로 글로벌 고객에게 세계 수준의 OEM/ODM 솔루션을 제공합니다.",
+            subtitle: "Top Performance Vietnam Co., Ltd.는 40년의 전문성, 최첨단 기술, 포괄적인 원스톱 서비스로 글로벌 고객에게 세계 수준의 OEM/ODM 솔루션을 제공합니다.",
             learnMore: "자세히 보기",
             contactUs: "문의하기",
             stats: {
@@ -2415,7 +2415,7 @@ const languages = {
                 title: "설계부터 양산까지, 저희가 실현해 드립니다",
                 lead: "제품 요구사항을 알려주시면 맞춤형 OEM/ODM 제안을 드립니다.",
                 highlight1: "OEM & ODM 원스톱",
-                highlight2: "39년 이상의 제조 노하우",
+                highlight2: "40년 이상의 제조 노하우",
                 highlight3: "베트남 생산 경쟁력",
                 emailButton: "growth@topperform.com 이메일",
                 responseNote: "보통 1–2 영업일 내에 답변드립니다.",
@@ -2467,7 +2467,7 @@ const languages = {
         about: {
             title: "Top Performance Vietnam 소개",
             lead: "전문 지식의 유산, 베트남에 뿌리를 두고 세계에 서비스",
-            subtitle: "Top Performance Vietnam은 2024년 설립된 대만 Tang Zhou Enterprise의 완전 자회사입니다. 모회사의 39년 이상 가구 제조 전문 지식을 바탕으로 베트남 흥옌성에 부지 49,000㎡, 공장 면적 85,000㎡ 규모의 수직 통합 제조 기지에 수백만 달러를 투자했습니다.",
+            subtitle: "Top Performance Vietnam은 2024년 설립된 대만 Tang Zhou Enterprise의 완전 자회사입니다. 모회사의 40년 이상 가구 제조 전문 지식을 바탕으로 베트남 흥옌성에 부지 49,000㎡, 공장 면적 85,000㎡ 규모의 수직 통합 제조 기지에 수백만 달러를 투자했습니다.",
             partner: "우리는 단순한 제조업체가 아닙니다—전략적 파트너입니다. 베트남의 공급망 이점과 관세 혜택을 통합하여 글로벌 고객에게 비용 효율적이고 고품질의 OEM/ODM 서비스를 제공합니다.",
                 capabilities: {
                 title: "포괄적인 역량",
@@ -2711,7 +2711,7 @@ const languages = {
         },
         hero: {
             title: "越南制造<br>引领家具卓越品质",
-            subtitle: "Top Performance Vietnam Co., Ltd. 凭借39年专业经验、尖端技术和全面一站式服务，为全球客户提供世界级的OEM/ODM解决方案。",
+            subtitle: "Top Performance Vietnam Co., Ltd. 凭借40年专业经验、尖端技术和全面一站式服务，为全球客户提供世界级的OEM/ODM解决方案。",
             learnMore: "了解更多",
             contactUs: "联系我们",
             stats: {
@@ -2798,7 +2798,7 @@ const languages = {
                 title: "从设计到量产，我们为您实践",
                 lead: "分享您的产品需求，我们的团队将提供量身定制的 OEM/ODM 方案。",
                 highlight1: "OEM & ODM 一站式",
-                highlight2: "39年以上制造经验",
+                highlight2: "40年以上制造经验",
                 highlight3: "越南生产优势",
                 emailButton: "发送邮件至 growth@topperform.com",
                 responseNote: "我们通常会在1–2个工作日内回复。",
@@ -2850,7 +2850,7 @@ const languages = {
         about: {
             title: "关于Top Performance Vietnam",
             lead: "传承专业，立足越南，放眼全球",
-            subtitle: "Top Performance Vietnam成立于2024年，是台湾唐洲企业的全资子公司。我们凭借母公司超过39年的家具制造经验，在越南兴安省投资千万美元，建立了土地面积49,000平方米、厂房面积85,000平方米的垂直整合制造基地。",
+            subtitle: "Top Performance Vietnam成立于2024年，是台湾唐洲企业的全资子公司。我们凭借母公司超过40年的家具制造经验，在越南兴安省投资千万美元，建立了土地面积49,000平方米、厂房面积85,000平方米的垂直整合制造基地。",
             partner: "我们不仅仅是制造商，更是客户的战略伙伴。通过整合越南在地的供应链优势与关税利益，我们为全球客户提供兼具成本效益与高品质的OEM/ODM服务。",
             capabilities: {
                 title: "综合能力",
@@ -3094,7 +3094,7 @@ const languages = {
         },
         hero: {
             title: "越南製造<br>引領家具卓越品質",
-            subtitle: "Top Performance Vietnam Co., Ltd. 憑藉39年專業經驗、尖端技術和全面一站式服務，為全球客戶提供世界級的OEM/ODM解決方案。",
+            subtitle: "Top Performance Vietnam Co., Ltd. 憑藉40年專業經驗、尖端技術和全面一站式服務，為全球客戶提供世界級的OEM/ODM解決方案。",
             learnMore: "了解更多", 
             contactUs: "聯繫我們",
             stats: {
@@ -3181,7 +3181,7 @@ const languages = {
                 title: "從設計到量產，我們為您實踐",
                 lead: "分享您的產品需求，我們的團隊將提供量身定制的 OEM/ODM 方案。",
                 highlight1: "OEM & ODM 一站式",
-                highlight2: "39年以上製造經驗",
+                highlight2: "40年以上製造經驗",
                 highlight3: "越南生產優勢",
                 emailButton: "寄信至 growth@topperform.com",
                 responseNote: "我們通常會在 1–2 個工作天內回覆。",
@@ -3233,7 +3233,7 @@ const languages = {
         about: {
             title: "關於Top Performance Vietnam",
             lead: "傳承專業，立足越南，放眼全球",
-            subtitle: "Top Performance Vietnam 成立於2024年，是台灣唐洲企業旗下的全資子公司。我們挾帶母公司超過39年的家具製造經驗，在越南興安省投資千萬美元，建立了一座土地面積49,000平方米、廠房面積85,000平方米的垂直整合製造基地。",
+            subtitle: "Top Performance Vietnam 成立於2024年，是台灣唐洲企業旗下的全資子公司。我們挾帶母公司超過40年的家具製造經驗，在越南興安省投資千萬美元，建立了一座土地面積49,000平方米、廠房面積85,000平方米的垂直整合製造基地。",
             partner: "我們不僅僅是製造商，更是客戶的策略夥伴。透過整合越南在地的供應鏈優勢與關稅利益，我們為全球客戶提供兼具成本效益與高品質的OEM/ODM服務。",
             capabilities: {
                 title: "綜合能力",
@@ -3463,3 +3463,26 @@ if (typeof module !== 'undefined' && module.exports) {
 if (typeof window !== 'undefined') {
     window.languages = languages;
 }
+
+// 年資每年自動加 1：2026 年是 40 年，2027 年起每年 +1（網頁上的數字和各語言文字都會跟著變）
+(function () {
+    var BASE_YEAR = 2026, BASE_YEARS = 40;
+    var years = BASE_YEARS + Math.max(0, new Date().getFullYear() - BASE_YEAR);
+    if (years === BASE_YEARS) return;
+    var re = /(^|[^0-9])40(?=\+|\s?(?:years|ans|años|năm|ปี|年|년))/g;
+    (function walk(obj) {
+        Object.keys(obj).forEach(function (k) {
+            var v = obj[k];
+            if (typeof v === 'string') obj[k] = v.replace(re, '$1' + years);
+            else if (v && typeof v === 'object') walk(v);
+        });
+    })(languages);
+    function updateStat() {
+        var el = document.querySelector('[data-exp-years]');
+        if (el) { el.setAttribute('data-number', String(years)); el.textContent = String(years); }
+    }
+    if (typeof document !== 'undefined') {
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', updateStat);
+        else updateStat();
+    }
+})();
