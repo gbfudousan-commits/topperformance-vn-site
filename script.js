@@ -21,6 +21,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // 延遲載入商品資料以確保DOM完全準備就緒
     setTimeout(() => {
         loadProducts();
+        prefillQuoteFromProduct();
     }, 100);
 });
 
@@ -435,10 +436,9 @@ function initializeScrollEffects() {
     }
 }
 
-// === 產品目錄（分類選單 + 產品清單）===
-// 產品資料來自 /api/products.php（由 offline.js 從 index.html 的 TOPP_OFFLINE_PRODUCTS 提供）
+// === 產品：首頁分類卡片 + 產品頁（products/）===
+// 產品資料在 products-data.js（window.TOPP_OFFLINE_PRODUCTS），由 offline.js 攔截 /api/products 請求後提供
 const CATALOG_CATEGORIES = [
-    { id: 'all', key: 'all', fallback: 'All Products' },
     { id: 'desks', key: 'desks', fallback: 'Office Desks' },
     { id: 'side-tables', key: 'sideTables', fallback: 'Side Tables' },
     { id: 'carts', key: 'carts', fallback: 'Mobile Storage Carts' },
@@ -446,20 +446,12 @@ const CATALOG_CATEGORIES = [
     { id: 'education', key: 'education', fallback: 'School Furniture' },
     { id: 'whiteboards', key: 'whiteboards', fallback: 'Whiteboards' }
 ];
-const CATALOG_PAGE_SIZE = 12;
 let catalogProducts = [];
-let catalogFilter = 'all';
-let catalogExpanded = false;
 
 function catalogText(key, fallback) {
     const value = getNestedValue(languages[currentLanguage] || {}, 'catalog.' + key)
         || getNestedValue(languages.en || {}, 'catalog.' + key);
     return typeof value === 'string' ? value : fallback;
-}
-
-function catalogCategoryName(categoryId) {
-    const cat = CATALOG_CATEGORIES.find(c => c.id === categoryId);
-    return cat ? catalogText(cat.key, cat.fallback) : '';
 }
 
 function escapeCatalogHtml(value) {
@@ -470,177 +462,205 @@ function escapeCatalogHtml(value) {
         .replace(/"/g, '&quot;');
 }
 
+// 圖片路徑：首頁是 ./photo/...，產品頁（products/）是 ../photo/...
 function resolveProductMediaUrl(path) {
     if (!path) return '';
     if (/^https?:\/\//i.test(path)) return path;
-    return path.startsWith('/') ? ('.' + path) : ('./' + path);
+    const base = (window.toppVnConfig && window.toppVnConfig.assetBase) || '.';
+    return path.startsWith('/') ? (base + path) : (base + '/' + path);
+}
+
+function productCover(product) {
+    const photos = product.photos || [];
+    const cover = photos.find(photo => photo.is_cover) || photos[0];
+    return cover ? resolveProductMediaUrl(cover.url || cover.thumbnail_url) : '';
+}
+
+function productQuoteUrl(product) {
+    const home = (window.toppVnConfig && window.toppVnConfig.homeUrl) || './';
+    return home + '?product=' + encodeURIComponent(product.id) + '#quote-form';
 }
 
 // 載入商品資料
 async function loadProducts() {
-    if (!currentLanguage) {
-        currentLanguage = 'en';
-    }
+    if (!currentLanguage) currentLanguage = 'en';
+    if (!document.getElementById('productCategoryCards') && !document.getElementById('ppContent')) return;
     try {
         const apiBase = (window.toppVnConfig && window.toppVnConfig.productsApi) || '/api/products.php';
         const response = await fetch(`${apiBase}?lang=${currentLanguage}&limit=500`);
         const data = await response.json();
-        if (data.success && data.data && data.data.length > 0) {
-            renderProducts(data.data);
-        } else {
-            renderNoProducts();
-        }
+        if (data.success && data.data) renderProducts(data.data);
     } catch (error) {
         console.error('載入商品失敗:', error);
-        renderNoProducts();
     }
 }
 
-// 渲染產品目錄
 function renderProducts(products) {
     // 沒有照片的產品先不顯示（避免出現破圖）
     catalogProducts = products.filter(p => p.photos && p.photos.length > 0);
-    initializeCatalogControls();
-    updateCatalogTabs();
-    renderCatalogGrid();
+    renderCategoryCards();
+    renderProductsPage();
 }
 
-function initializeCatalogControls() {
-    const tabs = document.querySelectorAll('.catalog-tab');
-    tabs.forEach(tab => {
-        if (tab.dataset.bound) return;
-        tab.dataset.bound = '1';
-        tab.addEventListener('click', function() {
-            catalogFilter = this.getAttribute('data-category') || 'all';
-            catalogExpanded = false;
-            updateCatalogTabs();
-            renderCatalogGrid();
-        });
-    });
-    const moreBtn = document.getElementById('catalogMoreBtn');
-    if (moreBtn && !moreBtn.dataset.bound) {
-        moreBtn.dataset.bound = '1';
-        moreBtn.addEventListener('click', function() {
-            catalogExpanded = true;
-            renderCatalogGrid();
-        });
-    }
-}
-
-function updateCatalogTabs() {
-    document.querySelectorAll('.catalog-tab').forEach(tab => {
-        const id = tab.getAttribute('data-category');
-        const count = id === 'all'
-            ? catalogProducts.length
-            : catalogProducts.filter(p => p.category === id).length;
-        const countEl = tab.querySelector('.catalog-tab-count');
-        if (countEl) countEl.textContent = String(count);
-        tab.hidden = count === 0;
-        const active = id === catalogFilter;
-        tab.classList.toggle('active', active);
-        tab.setAttribute('aria-selected', active ? 'true' : 'false');
-    });
-}
-
-function renderCatalogGrid() {
-    const grid = document.getElementById('productCatalog');
-    if (!grid) return;
-    const list = catalogFilter === 'all'
-        ? mixCatalogCategories(catalogProducts)
-        : catalogProducts.filter(p => p.category === catalogFilter);
-
-    grid.innerHTML = '';
-    list.forEach((product, index) => {
-        const card = createProductCard(product);
-        if (!catalogExpanded && index >= CATALOG_PAGE_SIZE) card.classList.add('is-hidden');
-        grid.appendChild(card);
-    });
-
-    const status = document.getElementById('catalogStatus');
-    if (status) {
-        status.textContent = catalogText('count', '{n} products').replace('{n}', String(list.length));
-    }
-    const moreBtn = document.getElementById('catalogMoreBtn');
-    if (moreBtn) {
-        const hiddenCount = catalogExpanded ? 0 : Math.max(0, list.length - CATALOG_PAGE_SIZE);
-        moreBtn.parentElement.hidden = hiddenCount === 0;
-        moreBtn.textContent = catalogText('showMore', 'Show more products') + ' (' + hiddenCount + ')';
-    }
-}
-
-// 「全部產品」輪流排列各分類，讓第一頁就看得到不同種類的產品
-function mixCatalogCategories(products) {
-    const groups = CATALOG_CATEGORIES.filter(c => c.id !== 'all')
-        .map(c => products.filter(p => p.category === c.id));
-    const others = products.filter(p => !CATALOG_CATEGORIES.some(c => c.id !== 'all' && c.id === p.category));
-    const mixed = [];
-    const longest = Math.max(0, ...groups.map(g => g.length));
-    for (let i = 0; i < longest; i++) {
-        groups.forEach(g => { if (g[i]) mixed.push(g[i]); });
-    }
-    return mixed.concat(others);
-}
-
-// 建立產品卡片
-function createProductCard(product) {
-    const card = document.createElement('article');
-    card.className = 'product-card catalog-card';
-    card.setAttribute('data-category', product.category || '');
-    card.setAttribute('data-product-id', product.id);
-    card.setAttribute('tabindex', '0');
-    card.setAttribute('role', 'button');
-    card.setAttribute('aria-label', (product.name || '') + ' - ' + catalogText('viewDetails', 'View details'));
-
-    const photos = product.photos || [];
-    const cover = photos.find(photo => photo.is_cover) || photos[0];
-    const imageUrl = cover ? resolveProductMediaUrl(cover.url || cover.thumbnail_url) : '';
-    const features = (product.features || []).slice(0, 2)
-        .map(feature => `<span class="feature">${escapeCatalogHtml(feature)}</span>`).join('');
-    const badge = product.is_new
-        ? `<span class="catalog-badge">${escapeCatalogHtml(catalogText('newBadge', 'New Design'))}</span>`
-        : '';
-    const code = product.code
-        ? `<div class="product-code">${escapeCatalogHtml(product.code)}</div>`
-        : '';
-
-    card.innerHTML = `
-        <div class="product-image">
-            <img src="${escapeCatalogHtml(imageUrl)}" alt="${escapeCatalogHtml(product.name)}" loading="lazy" decoding="async" width="800" height="600">
-            ${badge}
-        </div>
-        <div class="product-content">
-            <span class="catalog-card-category">${escapeCatalogHtml(catalogCategoryName(product.category))}</span>
-            <h3>${escapeCatalogHtml(product.name)}</h3>
-            <div class="product-features">${features}</div>
-            ${code}
-        </div>
-    `;
-
-    card.addEventListener('click', () => showProductModal(product));
-    card.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            showProductModal(product);
+// 首頁：分類卡片的數量與代表照片跟著產品資料更新
+function renderCategoryCards() {
+    const wrap = document.getElementById('productCategoryCards');
+    if (!wrap) return;
+    wrap.querySelectorAll('.category-card').forEach(card => {
+        const id = card.getAttribute('data-category');
+        const items = catalogProducts.filter(p => p.category === id);
+        card.hidden = items.length === 0;
+        const count = card.querySelector('.category-card-count');
+        if (count) count.textContent = String(items.length);
+        const img = card.querySelector('img');
+        if (img && items[0]) {
+            img.src = productCover(items[0]);
+            img.alt = catalogText(CATALOG_CATEGORIES.find(c => c.id === id)?.key || id, id);
         }
     });
-    return card;
 }
 
-// 沒有商品資料時的狀態
-function renderNoProducts() {
-    const grid = document.getElementById('productCatalog');
-    if (!grid) return;
-    grid.innerHTML = `
-        <div class="no-products-section" style="grid-column:1/-1">
-            <div class="no-products-content">
-                <h3 data-text="products.noProducts">Product zone is being built</h3>
-                <p data-text="products.noProductsDesc"></p>
+// ---------- 產品頁 ----------
+let productsPageBound = false;
+
+function createProductsPageCard(product) {
+    const card = document.createElement('article');
+    card.className = 'pp-card';
+    card.id = 'p-' + product.id;
+    card.setAttribute('data-product-id', product.id);
+    const viewPhotos = catalogText('viewPhotos', 'View photos');
+    const badge = product.is_new
+        ? `<span class="catalog-badge">${escapeCatalogHtml(catalogText('newBadge', 'New Design'))}</span>` : '';
+    const code = product.code ? `<span class="product-code">${escapeCatalogHtml(product.code)}</span>` : '';
+    const features = (product.features || []).slice(0, 2)
+        .map(f => `<span class="feature">${escapeCatalogHtml(f)}</span>`).join('');
+    card.innerHTML = `
+        <button type="button" class="pp-card-image" data-action="photos" aria-label="${escapeCatalogHtml(viewPhotos + ': ' + product.name)}">
+            <img src="${escapeCatalogHtml(productCover(product))}" alt="${escapeCatalogHtml(product.name)}" loading="lazy" decoding="async" width="800" height="600">
+            ${badge}
+        </button>
+        <div class="pp-card-body">
+            <h3>${escapeCatalogHtml(product.name)}</h3>
+            ${code}
+            <p class="pp-card-desc">${escapeCatalogHtml(product.description)}</p>
+            <div class="product-features">${features}</div>
+            <div class="pp-card-actions">
+                <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span>${escapeCatalogHtml(viewPhotos)}</span></button>
+                <a class="pp-btn pp-btn--primary" href="${escapeCatalogHtml(productQuoteUrl(product))}">${escapeCatalogHtml(catalogText('requestQuote', 'Request a quote'))}</a>
             </div>
         </div>
     `;
-    const more = document.getElementById('catalogMoreBtn');
-    if (more) more.parentElement.hidden = true;
-    applyLanguage(currentLanguage);
+    card.querySelectorAll('[data-action="photos"]').forEach(btn => {
+        btn.addEventListener('click', () => showProductModal(product));
+    });
+    card._searchText = [product.name, product.code, product.description].concat(product.features || [])
+        .join(' ').toLowerCase();
+    return card;
+}
+
+function renderProductsPage() {
+    const content = document.getElementById('ppContent');
+    if (!content) return;
+    content.querySelectorAll('.pp-section').forEach(section => {
+        const id = section.getAttribute('data-category');
+        const items = catalogProducts.filter(p => p.category === id);
+        const grid = section.querySelector('.pp-grid');
+        grid.innerHTML = '';
+        items.forEach(p => grid.appendChild(createProductsPageCard(p)));
+        const count = section.querySelector('.pp-section-head .catalog-tab-count');
+        if (count) count.textContent = String(items.length);
+    });
+    document.querySelectorAll('.pp-side-link').forEach(link => {
+        const id = link.getAttribute('data-category');
+        const n = id === 'all' ? catalogProducts.length : catalogProducts.filter(p => p.category === id).length;
+        const count = link.querySelector('.catalog-tab-count');
+        if (count) count.textContent = String(n);
+    });
+    bindProductsPage();
+    applyProductsFilter();
+}
+
+function setProductsCategory(category, scroll) {
+    const select = document.getElementById('ppCategory');
+    if (!select) return;
+    if (![...select.options].some(o => o.value === category)) category = 'all';
+    select.value = category;
+    try { history.replaceState(null, '', location.pathname + location.search + '#' + category); } catch (e) {}
+    applyProductsFilter();
+    if (scroll) {
+        const target = document.querySelector('.pp-layout');
+        if (target) {
+            const top = target.getBoundingClientRect().top + window.scrollY - 150;
+            window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+        }
+    }
+}
+
+function bindProductsPage() {
+    if (productsPageBound) return;
+    productsPageBound = true;
+    const select = document.getElementById('ppCategory');
+    const search = document.getElementById('ppSearch');
+    if (select) select.addEventListener('change', () => setProductsCategory(select.value, true));
+    if (search) search.addEventListener('input', applyProductsFilter);
+    document.querySelectorAll('.pp-side-link').forEach(link => {
+        link.addEventListener('click', e => {
+            e.preventDefault();
+            setProductsCategory(link.getAttribute('data-category'), true);
+        });
+    });
+    // 從首頁分類卡片進來（products/#desks）時，直接顯示該分類
+    const hash = decodeURIComponent((location.hash || '').replace('#', ''));
+    if (hash && select && [...select.options].some(o => o.value === hash)) {
+        select.value = hash;
+    } else if (/^p-\d+$/.test(hash)) {
+        setTimeout(() => {
+            const card = document.getElementById(hash);
+            if (card) card.scrollIntoView({ block: 'center' });
+        }, 300);
+    }
+}
+
+function applyProductsFilter() {
+    const select = document.getElementById('ppCategory');
+    const search = document.getElementById('ppSearch');
+    const category = select ? select.value : 'all';
+    const query = search ? search.value.trim().toLowerCase() : '';
+    let visible = 0;
+    document.querySelectorAll('.pp-section').forEach(section => {
+        const inCategory = category === 'all' || section.getAttribute('data-category') === category;
+        let sectionVisible = 0;
+        section.querySelectorAll('.pp-card').forEach(card => {
+            const text = card._searchText || card.textContent.toLowerCase();
+            const show = inCategory && (!query || text.includes(query));
+            card.hidden = !show;
+            if (show) sectionVisible++;
+        });
+        section.hidden = sectionVisible === 0;
+        visible += sectionVisible;
+    });
+    const status = document.getElementById('ppStatus');
+    if (status) status.textContent = catalogText('count', '{n} products').replace('{n}', String(visible));
+    const empty = document.getElementById('ppEmpty');
+    if (empty) empty.hidden = visible > 0;
+    document.querySelectorAll('.pp-side-link').forEach(link => {
+        const active = link.getAttribute('data-category') === category;
+        link.classList.toggle('active', active);
+        if (active) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
+    });
+}
+
+// 首頁：從產品頁按「詢價」過來（?product=ID），自動在詢價表單填上產品名稱
+function prefillQuoteFromProduct() {
+    const id = new URLSearchParams(location.search).get('product');
+    const textarea = document.getElementById('quote-message');
+    if (!id || !textarea || textarea.value.trim()) return;
+    const all = window.TOPP_OFFLINE_PRODUCTS || {};
+    const bucket = all[currentLanguage] || all.en;
+    const product = bucket && bucket.data && bucket.data.find(p => String(p.id) === String(id));
+    if (!product) return;
+    textarea.value = catalogText('quotePrefix', "I'm interested in: ") + product.name + '\n';
+    textarea.dispatchEvent(new Event('input', { bubbles: true }));
 }
 
 // 查看商品詳情
@@ -722,7 +742,7 @@ function showProductModal(product) {
             const item = document.createElement('div');
             item.className = 'gallery-item';
             const img = document.createElement('img');
-            img.src = /^https?:\/\//i.test(photo.url) ? photo.url : ('.' + photo.url);
+            img.src = resolveProductMediaUrl(photo.url);
             img.alt = (product.name || '') + ' - ' + (index + 1);
             img.loading = 'lazy';
             const overlay = document.createElement('div');
@@ -732,7 +752,7 @@ function showProductModal(product) {
             item.appendChild(overlay);
             item.addEventListener('click', function() {
                 if (typeof window.openGalleryLightbox === 'function') {
-                    window.openGalleryLightbox(photo.url, img.alt);
+                    window.openGalleryLightbox(img.src, img.alt);
                 } else {
                     window.open(photo.url, '_blank');
                 }
@@ -809,6 +829,9 @@ function showProductModal(product) {
         }
     }
     
+    const quoteLink = modal.querySelector('[data-product-quote]');
+    if (quoteLink) quoteLink.href = productQuoteUrl(product);
+
     // 顯示模態框
     openModal('productModal');
 }
