@@ -5,7 +5,6 @@ const SUPPORTED_LANGUAGES = ['en', 'zh-TW', 'vi', 'fr', 'es', 'ja'];
 function isSupportedLanguage(lang) {
     return SUPPORTED_LANGUAGES.includes(lang) && !!languages[lang];
 }
-let productsSwiper = null;
 
 document.addEventListener('DOMContentLoaded', function() {
     initializeTheme();
@@ -436,31 +435,59 @@ function initializeScrollEffects() {
     }
 }
 
-// === 產品載入功能 ===
-// 載入ERP商品資料
+// === 產品目錄（分類選單 + 產品清單）===
+// 產品資料來自 /api/products.php（由 offline.js 從 index.html 的 TOPP_OFFLINE_PRODUCTS 提供）
+const CATALOG_CATEGORIES = [
+    { id: 'all', key: 'all', fallback: 'All Products' },
+    { id: 'desks', key: 'desks', fallback: 'Office Desks' },
+    { id: 'side-tables', key: 'sideTables', fallback: 'Side Tables' },
+    { id: 'carts', key: 'carts', fallback: 'Mobile Storage Carts' },
+    { id: 'storage', key: 'storage', fallback: 'Storage Cabinets' },
+    { id: 'education', key: 'education', fallback: 'School Furniture' },
+    { id: 'whiteboards', key: 'whiteboards', fallback: 'Whiteboards' }
+];
+const CATALOG_PAGE_SIZE = 12;
+let catalogProducts = [];
+let catalogFilter = 'all';
+let catalogExpanded = false;
+
+function catalogText(key, fallback) {
+    const value = getNestedValue(languages[currentLanguage] || {}, 'catalog.' + key)
+        || getNestedValue(languages.en || {}, 'catalog.' + key);
+    return typeof value === 'string' ? value : fallback;
+}
+
+function catalogCategoryName(categoryId) {
+    const cat = CATALOG_CATEGORIES.find(c => c.id === categoryId);
+    return cat ? catalogText(cat.key, cat.fallback) : '';
+}
+
+function escapeCatalogHtml(value) {
+    return String(value == null ? '' : value)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+}
+
+function resolveProductMediaUrl(path) {
+    if (!path) return '';
+    if (/^https?:\/\//i.test(path)) return path;
+    return path.startsWith('/') ? ('.' + path) : ('./' + path);
+}
+
+// 載入商品資料
 async function loadProducts() {
-    // 確保 currentLanguage 已初始化
     if (!currentLanguage) {
-        currentLanguage = 'en'; // 預設英文
+        currentLanguage = 'en';
     }
-    
-    console.log('loadProducts 開始執行, currentLanguage:', currentLanguage);
     try {
         const apiBase = (window.toppVnConfig && window.toppVnConfig.productsApi) || '/api/products.php';
-        const apiUrl = `${apiBase}?lang=${currentLanguage}&limit=10`;
-        console.log('API URL:', apiUrl);
-        
-        const response = await fetch(apiUrl);
-        console.log('API Response:', response.status, response.statusText);
-        
+        const response = await fetch(`${apiBase}?lang=${currentLanguage}&limit=500`);
         const data = await response.json();
-        console.log('API Data:', data);
-        
-        if (data.success && data.data.length > 0) {
-            console.log('有商品資料，載入商品列表');
+        if (data.success && data.data && data.data.length > 0) {
             renderProducts(data.data);
         } else {
-            console.log('無商品資料，顯示無商品狀態');
             renderNoProducts();
         }
     } catch (error) {
@@ -469,151 +496,151 @@ async function loadProducts() {
     }
 }
 
-// 渲染商品列表
+// 渲染產品目錄
 function renderProducts(products) {
-    const productsSlider = document.querySelector('.products-slider');
-    if (!productsSlider) return;
-    
-    // 重新創建完整的swiper結構
-    productsSlider.innerHTML = `
-        <div class="swiper-wrapper" id="products-swiper-wrapper">
-            <!-- 商品資料將在這裡動態插入 -->
-        </div>
-        <div class="swiper-pagination"></div>
-        <div class="swiper-button-next"></div>
-        <div class="swiper-button-prev"></div>
-    `;
-    
-    const wrapper = document.getElementById('products-swiper-wrapper');
-    
-    products.forEach(product => {
-        const slide = createProductSlide(product);
-        wrapper.appendChild(slide);
+    // 沒有照片的產品先不顯示（避免出現破圖）
+    catalogProducts = products.filter(p => p.photos && p.photos.length > 0);
+    initializeCatalogControls();
+    updateCatalogTabs();
+    renderCatalogGrid();
+}
+
+function initializeCatalogControls() {
+    const tabs = document.querySelectorAll('.catalog-tab');
+    tabs.forEach(tab => {
+        if (tab.dataset.bound) return;
+        tab.dataset.bound = '1';
+        tab.addEventListener('click', function() {
+            catalogFilter = this.getAttribute('data-category') || 'all';
+            catalogExpanded = false;
+            updateCatalogTabs();
+            renderCatalogGrid();
+        });
+    });
+    const moreBtn = document.getElementById('catalogMoreBtn');
+    if (moreBtn && !moreBtn.dataset.bound) {
+        moreBtn.dataset.bound = '1';
+        moreBtn.addEventListener('click', function() {
+            catalogExpanded = true;
+            renderCatalogGrid();
+        });
+    }
+}
+
+function updateCatalogTabs() {
+    document.querySelectorAll('.catalog-tab').forEach(tab => {
+        const id = tab.getAttribute('data-category');
+        const count = id === 'all'
+            ? catalogProducts.length
+            : catalogProducts.filter(p => p.category === id).length;
+        const countEl = tab.querySelector('.catalog-tab-count');
+        if (countEl) countEl.textContent = String(count);
+        tab.hidden = count === 0;
+        const active = id === catalogFilter;
+        tab.classList.toggle('active', active);
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+}
+
+function renderCatalogGrid() {
+    const grid = document.getElementById('productCatalog');
+    if (!grid) return;
+    const list = catalogFilter === 'all'
+        ? mixCatalogCategories(catalogProducts)
+        : catalogProducts.filter(p => p.category === catalogFilter);
+
+    grid.innerHTML = '';
+    list.forEach((product, index) => {
+        const card = createProductCard(product);
+        if (!catalogExpanded && index >= CATALOG_PAGE_SIZE) card.classList.add('is-hidden');
+        grid.appendChild(card);
     });
 
-    applyLanguage(currentLanguage);
-    
-    // 重新初始化Swiper
-    initializeProductsSwiper();
+    const status = document.getElementById('catalogStatus');
+    if (status) {
+        status.textContent = catalogText('count', '{n} products').replace('{n}', String(list.length));
+    }
+    const moreBtn = document.getElementById('catalogMoreBtn');
+    if (moreBtn) {
+        const hiddenCount = catalogExpanded ? 0 : Math.max(0, list.length - CATALOG_PAGE_SIZE);
+        moreBtn.parentElement.hidden = hiddenCount === 0;
+        moreBtn.textContent = catalogText('showMore', 'Show more products') + ' (' + hiddenCount + ')';
+    }
 }
 
-// 創建商品卡片
-function createProductSlide(product) {
-    const slide = document.createElement('div');
-    slide.className = 'swiper-slide';
-    
-    // 處理照片 - 優先選擇封面照片
-    let selectedPhoto = null;
-    if (product.photos && product.photos.length > 0) {
-        // 尋找封面照片
-        selectedPhoto = product.photos.find(photo => photo.is_cover) || product.photos[0];
+// 「全部產品」輪流排列各分類，讓第一頁就看得到不同種類的產品
+function mixCatalogCategories(products) {
+    const groups = CATALOG_CATEGORIES.filter(c => c.id !== 'all')
+        .map(c => products.filter(p => p.category === c.id));
+    const others = products.filter(p => !CATALOG_CATEGORIES.some(c => c.id !== 'all' && c.id === p.category));
+    const mixed = [];
+    const longest = Math.max(0, ...groups.map(g => g.length));
+    for (let i = 0; i < longest; i++) {
+        groups.forEach(g => { if (g[i]) mixed.push(g[i]); });
     }
-    const themeAssets = (window.toppVnConfig && window.toppVnConfig.themeUrl) || '';
-    const resolveMediaUrl = (path) => {
-        if (!path) return '';
-        if (/^https?:\/\//i.test(path)) return path;
-        return path.startsWith('/') ? ('.' + path) : (themeAssets + '/' + path.replace(/^\//, ''));
-    };
-    const imageUrl = selectedPhoto
-        ? resolveMediaUrl(selectedPhoto.url || selectedPhoto.thumbnail_url)
-        : themeAssets + '/assets/images/products/product-1.png';
-    const imageAlt = `${product.name} - ${product.description || 'Product Image'}`;
-    
-    // 處理規格
-    const specs = [];
-    if (product.specifications.width_cm) specs.push(`W${product.specifications.width_cm}cm`);
-    if (product.specifications.depth_cm) specs.push(`D${product.specifications.depth_cm}cm`);
-    if (product.specifications.height_cm) specs.push(`H${product.specifications.height_cm}cm`);
-    if (product.specifications.weight_kg) specs.push(`${product.specifications.weight_kg}kg`);
+    return mixed.concat(others);
+}
 
-    const viewDetailsText = getNestedValue(languages[currentLanguage], 'products.viewDetails') || 'View Details';
-    
-    slide.innerHTML = `
-        <div class="product-card">
-            <div class="product-image">
-                <img src="${imageUrl}" alt="${imageAlt}" loading="lazy" decoding="async" width="800" height="600">
-                <div class="product-overlay">
-                    <button class="product-btn" data-product-id="${product.id}" onclick="viewProductDetails(${product.id})">
-                        <span data-text="products.viewDetails">${viewDetailsText}</span>
-                    </button>
-                </div>
-            </div>
-            <div class="product-content">
-                <div class="product-features">
-                    ${product.features.map(feature => `<span class="feature">${feature}</span>`).join('')}
-                </div>
-                <h3>${product.name}</h3>
-                <div class="product-code">${product.code}</div>
-            </div>
+// 建立產品卡片
+function createProductCard(product) {
+    const card = document.createElement('article');
+    card.className = 'product-card catalog-card';
+    card.setAttribute('data-category', product.category || '');
+    card.setAttribute('data-product-id', product.id);
+    card.setAttribute('tabindex', '0');
+    card.setAttribute('role', 'button');
+    card.setAttribute('aria-label', (product.name || '') + ' - ' + catalogText('viewDetails', 'View details'));
+
+    const photos = product.photos || [];
+    const cover = photos.find(photo => photo.is_cover) || photos[0];
+    const imageUrl = cover ? resolveProductMediaUrl(cover.url || cover.thumbnail_url) : '';
+    const features = (product.features || []).slice(0, 2)
+        .map(feature => `<span class="feature">${escapeCatalogHtml(feature)}</span>`).join('');
+    const badge = product.is_new
+        ? `<span class="catalog-badge">${escapeCatalogHtml(catalogText('newBadge', 'New Design'))}</span>`
+        : '';
+    const code = product.code
+        ? `<div class="product-code">${escapeCatalogHtml(product.code)}</div>`
+        : '';
+
+    card.innerHTML = `
+        <div class="product-image">
+            <img src="${escapeCatalogHtml(imageUrl)}" alt="${escapeCatalogHtml(product.name)}" loading="lazy" decoding="async" width="800" height="600">
+            ${badge}
+        </div>
+        <div class="product-content">
+            <span class="catalog-card-category">${escapeCatalogHtml(catalogCategoryName(product.category))}</span>
+            <h3>${escapeCatalogHtml(product.name)}</h3>
+            <div class="product-features">${features}</div>
+            ${code}
         </div>
     `;
-    
-    return slide;
+
+    card.addEventListener('click', () => showProductModal(product));
+    card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            showProductModal(product);
+        }
+    });
+    return card;
 }
 
-// 顯示無商品狀態
+// 沒有商品資料時的狀態
 function renderNoProducts() {
-    console.log('renderNoProducts 開始執行');
-    const productsSlider = document.querySelector('.products-slider');
-    console.log('找到 products-slider:', !!productsSlider);
-    
-    if (!productsSlider) return;
-    
-    // 完全替換slider結構為簡短介紹
-    productsSlider.innerHTML = `
-        <div class="no-products-section">
+    const grid = document.getElementById('productCatalog');
+    if (!grid) return;
+    grid.innerHTML = `
+        <div class="no-products-section" style="grid-column:1/-1">
             <div class="no-products-content">
-                <div class="no-products-icon">
-                    <i class="fas fa-cog fa-spin"></i>
-                </div>
-                <h3 data-text="products.noProducts">商品展示區建置中</h3>
-                <p data-text="products.noProductsDesc">我們正在精心準備產品展示內容，敬請期待我們的優質傢俱產品。</p>
-                <div class="product-intro">
-                    <p data-text="products.introLine1">Top Performance Vietnam 專注於提供高品質的辦公傢俱、教育傢俱及家居用品。</p>
-                    <p data-text="products.introLine2">我們的產品涵蓋辦公桌椅、收納櫃、兒童傢俱等多元化系列，滿足不同客戶需求。</p>
-                </div>
+                <h3 data-text="products.noProducts">Product zone is being built</h3>
+                <p data-text="products.noProductsDesc"></p>
             </div>
         </div>
     `;
-    
-    console.log('無商品內容已插入');
-    
-    // 應用翻譯
-    console.log('應用翻譯, currentLanguage:', currentLanguage);
+    const more = document.getElementById('catalogMoreBtn');
+    if (more) more.parentElement.hidden = true;
     applyLanguage(currentLanguage);
-}
-
-// 初始化商品Swiper
-function initializeProductsSwiper() {
-    if (productsSwiper) {
-        productsSwiper.destroy(true, true);
-    }
-    
-    productsSwiper = new Swiper('.products-slider', {
-        slidesPerView: 1,
-        spaceBetween: 30,
-        loop: true,
-        autoplay: {
-            delay: 5000,
-            disableOnInteraction: false,
-        },
-        pagination: {
-            el: '.swiper-pagination',
-            clickable: true,
-        },
-        navigation: {
-            nextEl: '.swiper-button-next',
-            prevEl: '.swiper-button-prev',
-        },
-        breakpoints: {
-            768: {
-                slidesPerView: 2,
-            },
-            1024: {
-                slidesPerView: 3,
-            },
-        },
-    });
 }
 
 // 查看商品詳情
@@ -623,7 +650,7 @@ async function viewProductDetails(productId) {
     try {
         // 從API獲取商品詳情
         const apiBase = (window.toppVnConfig && window.toppVnConfig.productsApi) || '/api/products.php';
-        const response = await fetch(`${apiBase}?lang=${currentLanguage}&limit=100`);
+        const response = await fetch(`${apiBase}?lang=${currentLanguage}&limit=500`);
         const data = await response.json();
         
         if (data.success && data.data) {
@@ -652,7 +679,10 @@ function showProductModal(product) {
     
     // 設置商品編號
     const codeElement = modal.querySelector('[data-product-code]');
-    if (codeElement) codeElement.textContent = product.code || '';
+    if (codeElement) {
+        codeElement.textContent = product.code || '';
+        codeElement.hidden = !product.code;
+    }
     
     // 設置商品描述
     const descElement = modal.querySelector('[data-product-desc]');
@@ -662,8 +692,10 @@ function showProductModal(product) {
     const featuresElement = modal.querySelector('[data-product-features]');
     if (featuresElement) {
         featuresElement.innerHTML = '';
-        if (product.features && product.features.length > 0) {
-            product.features.forEach(feature => {
+        const featureList = (product.features || []).slice();
+        if (product.is_new) featureList.unshift(catalogText('newBadge', 'New Design'));
+        if (featureList.length > 0) {
+            featureList.forEach(feature => {
                 const span = document.createElement('span');
                 span.className = 'feature-tag';
                 span.textContent = feature;
@@ -772,7 +804,7 @@ function showProductModal(product) {
         if (!hasSpecs) {
             const noSpecsDiv = document.createElement('div');
             noSpecsDiv.style.cssText = 'grid-column:1/-1;text-align:center;padding:20px;color:#999;font-style:italic';
-            noSpecsDiv.textContent = '規格資訊待更新';
+            noSpecsDiv.textContent = catalogText('specsOnRequest', 'Sizes, materials and colors can be customized. Contact us for specifications and a quotation.');
             specsElement.appendChild(noSpecsDiv);
         }
     }
