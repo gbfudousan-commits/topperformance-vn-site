@@ -289,14 +289,14 @@
   ]
 }
     </script>
-    <link rel="stylesheet" href="../fonts/plus-jakarta-sans.css">
-    <link rel="stylesheet" href="../fonts/inter.css">
+    <link rel="stylesheet" href="../fonts/plus-jakarta-sans.css?v=20261226b">
+    <link rel="stylesheet" href="../fonts/inter.css?v=20261226b">
     <link rel="stylesheet" href="../fontawesome/css/all.min.css">
-    <link rel="stylesheet" href="../css/tokens.css">
+    <link rel="stylesheet" href="../css/tokens.css?v=20261226b">
     <link rel="stylesheet" href="../swiper/swiper-bundle.min.css">
-    <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/theme.css">
-    <link rel="stylesheet" href="../css/multilingual-layout.css">
+    <link rel="stylesheet" href="../css/style.css?v=20261226b">
+    <link rel="stylesheet" href="../css/theme.css?v=20261226b">
+    <link rel="stylesheet" href="../css/multilingual-layout.css?v=20261226b">
 </head>
 <body class="topp-vn-products">
 
@@ -387,42 +387,34 @@
     <main class="main-content products-page" id="all">
         <section class="pp-hero">
             <div class="container">
-                <nav class="pp-breadcrumb" aria-label="Breadcrumb"><a href="../" data-text="catalog.breadcrumbHome">Home</a> <span aria-hidden="true">/</span> <span data-text="nav.products">Products</span></nav>
+                <p class="pp-eyebrow"><a href="../" data-text="catalog.breadcrumbHome">Home</a> <span aria-hidden="true">/</span> <span data-text="catalog.eyebrow">Products</span></p>
                 <h1 data-text="catalog.pageTitle">Find office and school furniture by category</h1>
-                <p data-text="catalog.pageIntro">Browse our furniture by category. We are an OEM/ODM manufacturer, so we can also build to your own drawings, sizes and colors.</p>
+                <p class="pp-intro" data-text="catalog.pageIntro">Choose a category, or search by name, color or feature. We are an OEM/ODM manufacturer, so we can also build to your own drawings.</p>
             </div>
         </section>
-        <div class="pp-toolbar">
-            <div class="container pp-toolbar-inner">
-                <label class="pp-field">
-                    <span class="pp-field-label" data-text="catalog.categoryLabel">Product category</span>
-                    <select id="ppCategory"><option value="all" data-text="catalog.all">All Products</option><option value="desks" data-text="catalog.desks">Office Desks</option><option value="side-tables" data-text="catalog.sideTables">Side Tables</option><option value="carts" data-text="catalog.carts">Mobile Storage Carts</option><option value="storage" data-text="catalog.storage">Storage Cabinets</option><option value="education" data-text="catalog.education">School Furniture</option><option value="whiteboards" data-text="catalog.whiteboards">Whiteboards</option></select>
-                </label>
-                <label class="pp-field pp-field--search">
-                    <span class="pp-field-label" data-text="catalog.searchLabel">Search products</span>
-                    <span class="pp-search"><i class="fas fa-search" aria-hidden="true"></i><input type="search" id="ppSearch" data-placeholder="catalog.searchPlaceholder" placeholder="Search by product name…" autocomplete="off"></span>
-                </label>
-                <p class="pp-status" id="ppStatus" aria-live="polite">29 products</p>
-            </div>
-        </div>
         <div class="container pp-layout">
             <aside class="pp-sidebar">
-                <nav data-aria-label="catalog.filterLabel" aria-label="Filter products by category">
-                    <ul>
-                        <li><a href="#all" class="pp-side-link active" data-category="all"><span data-text="catalog.all">All Products</span> <span class="catalog-tab-count">29</span></a></li>
-                        <li><a href="#desks" class="pp-side-link" data-category="desks"><span data-text="catalog.desks">Office Desks</span> <span class="catalog-tab-count">11</span></a></li>
-                        <li><a href="#side-tables" class="pp-side-link" data-category="side-tables"><span data-text="catalog.sideTables">Side Tables</span> <span class="catalog-tab-count">5</span></a></li>
-                        <li><a href="#carts" class="pp-side-link" data-category="carts"><span data-text="catalog.carts">Mobile Storage Carts</span> <span class="catalog-tab-count">3</span></a></li>
-                        <li><a href="#storage" class="pp-side-link" data-category="storage"><span data-text="catalog.storage">Storage Cabinets</span> <span class="catalog-tab-count">5</span></a></li>
-                        <li><a href="#education" class="pp-side-link" data-category="education"><span data-text="catalog.education">School Furniture</span> <span class="catalog-tab-count">3</span></a></li>
-                        <li><a href="#whiteboards" class="pp-side-link" data-category="whiteboards"><span data-text="catalog.whiteboards">Whiteboards</span> <span class="catalog-tab-count">2</span></a></li>
-                    </ul>
-                </nav>
+                <div class="pp-sidebar-inner">
+                    <label class="pp-search-label" for="ppSearch" data-text="catalog.searchLabel">Search products</label>
+                    <input type="search" id="ppSearch" class="pp-search-input" data-placeholder="catalog.searchPlaceholder" placeholder="e.g. drawer, walnut, height-adjustable" autocomplete="off">
+                    <nav class="pp-side-nav" data-aria-label="catalog.filterLabel" aria-label="Filter products by category">
+                        <ul>
+                        <li><a href="#all" class="pp-side-link active" data-category="all" aria-current="true"><span data-text="catalog.all">All Products</span> <span class="pp-side-count">29</span></a></li>
+                        <li><a href="#desks" class="pp-side-link" data-category="desks"><span data-text="catalog.desks">Office Desks</span> <span class="pp-side-count">11</span></a></li>
+                        <li><a href="#side-tables" class="pp-side-link" data-category="side-tables"><span data-text="catalog.sideTables">Side Tables</span> <span class="pp-side-count">5</span></a></li>
+                        <li><a href="#carts" class="pp-side-link" data-category="carts"><span data-text="catalog.carts">Mobile Storage Carts</span> <span class="pp-side-count">3</span></a></li>
+                        <li><a href="#storage" class="pp-side-link" data-category="storage"><span data-text="catalog.storage">Storage Cabinets</span> <span class="pp-side-count">5</span></a></li>
+                        <li><a href="#education" class="pp-side-link" data-category="education"><span data-text="catalog.education">School Furniture</span> <span class="pp-side-count">3</span></a></li>
+                        <li><a href="#whiteboards" class="pp-side-link" data-category="whiteboards"><span data-text="catalog.whiteboards">Whiteboards</span> <span class="pp-side-count">2</span></a></li>
+                        </ul>
+                    </nav>
+                </div>
             </aside>
             <div class="pp-content" id="ppContent">
+                <p class="pp-status" id="ppStatus" aria-live="polite">29 products</p>
                     <section class="pp-section" id="desks" data-category="desks" aria-labelledby="h-desks">
                         <div class="pp-section-head">
-                            <h2 id="h-desks"><span data-text="catalog.desks">Office Desks</span> <span class="catalog-tab-count">11</span></h2>
+                            <h2 id="h-desks" data-text="catalog.desks">Office Desks</h2>
                             <p data-text="catalog.catDesc.desks">Executive, L-shaped and everyday office desks with matching drawer pedestals.</p>
                         </div>
                         <div class="pp-grid">
@@ -435,9 +427,9 @@
                                 <h3>X-Frame Executive Desk with Pedestal</h3>
                                 
                                 <p class="pp-card-desc">An executive desk with a white X-shaped frame, a three-drawer pedestal and a white modesty panel, shown with a matching return. A clean, modern look for private offices and manager rooms.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">X-shaped frame</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=101#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -451,9 +443,9 @@
                                 <h3>X-Leg Executive Desk</h3>
                                 
                                 <p class="pp-card-desc">A spacious executive desk on bold white X-shaped legs with a white modesty panel. The open design keeps the office light and airy.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">Bold X-shaped legs</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=102#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -467,9 +459,9 @@
                                 <h3>L-Shaped Desk with Drawer Pedestal</h3>
                                 
                                 <p class="pp-card-desc">An L-shaped office desk with a white frame, a white modesty panel and a built-in three-drawer pedestal. The corner layout gives a large work surface for monitors and documents.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">L-shaped layout</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=103#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -483,9 +475,9 @@
                                 <h3>Loop-Leg Desk with Mobile Pedestal</h3>
                                 
                                 <p class="pp-card-desc">A simple office desk with white loop legs, paired with a mobile drawer pedestal on casters that slides under the desktop. The pedestal comes in all-white or with wood-tone drawer fronts.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">Loop legs</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=104#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -499,9 +491,9 @@
                                 <h3>Loop-Leg Desk with Side Storage Unit</h3>
                                 
                                 <p class="pp-card-desc">A loop-leg office desk with an attached side storage unit combining open compartments and wood-tone doors, keeping files and daily items within reach.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">Loop legs</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=105#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -515,9 +507,9 @@
                                 <h3>Loop-Leg Desk with Three-Drawer Pedestal</h3>
                                 
                                 <p class="pp-card-desc">A loop-leg office desk with a full wood-tone three-drawer pedestal at one end. A practical everyday workstation for open offices and home offices.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">Loop legs</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=106#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -531,9 +523,9 @@
                                 <h3>Loop-Leg Desk with Drawer Cabinet</h3>
                                 
                                 <p class="pp-card-desc">A loop-leg office desk with a drawer cabinet built into one side, available with a wood-tone or a white-framed cabinet. Clean lines that fit any modern workspace.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">Loop legs</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=107#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -547,9 +539,9 @@
                                 <h3>Two-Person Face-to-Face Workstation</h3>
                                 
                                 <p class="pp-card-desc">A shared desk for two people sitting face to face, with a rounded tabletop, angled white legs and a central storage unit with open compartments and doors. Suited to team offices and collaborative areas.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">Seats two face to face</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=108#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -563,9 +555,9 @@
                                 <h3>V-Leg Writing Desk</h3>
                                 
                                 <p class="pp-card-desc">A minimalist writing desk with a soft-cornered tabletop on sculptural white V-shaped legs. Light and clean, for home offices, studies and small offices.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">V-shaped legs</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=109#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -579,9 +571,9 @@
                                 <h3>V-Leg Desk with Drawer Pedestal</h3>
                                 
                                 <p class="pp-card-desc">An office desk with a white V-shaped leg, a white modesty panel and a three-drawer pedestal supporting the other end. Combines a light look with practical storage.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">V-shaped leg</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=110#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -595,9 +587,9 @@
                                 <h3>V-Leg L-Shaped Desk with Storage Return</h3>
                                 
                                 <p class="pp-card-desc">An L-shaped desk with a white V-shaped leg and a storage return featuring open shelves, doors and a drawer. Can be set up for left- or right-hand corners.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">L-shaped layout</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=111#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -606,7 +598,7 @@
                     </section>
                     <section class="pp-section" id="side-tables" data-category="side-tables" aria-labelledby="h-side-tables">
                         <div class="pp-section-head">
-                            <h2 id="h-side-tables"><span data-text="catalog.sideTables">Side Tables</span> <span class="catalog-tab-count">5</span></h2>
+                            <h2 id="h-side-tables" data-text="catalog.sideTables">Side Tables</h2>
                             <p data-text="catalog.catDesc.sideTables">Height-adjustable and over-sofa side tables for lounges, offices and homes.</p>
                         </div>
                         <div class="pp-grid">
@@ -619,9 +611,9 @@
                                 <h3>Pedestal Side Table with Cross Base</h3>
                                 
                                 <p class="pp-card-desc">A side table with a rounded top on a single wood-tone column and a metal cross base. A small, stable surface beside a sofa or armchair for books, drinks and snacks.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">Rounded tabletop</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=115#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -635,9 +627,9 @@
                                 <h3>Height-Adjustable Oval Side Table</h3>
                                 
                                 <p class="pp-card-desc">A side table with an organic oval top and a white lifting column, so the height can be raised or lowered to suit a sofa, armchair or bedside.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">Height adjustable</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=116#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -651,9 +643,9 @@
                                 <h3>Height-Adjustable Rectangular Side Table</h3>
                                 
                                 <p class="pp-card-desc">A rectangular side table with rounded corners on a white lifting column and a matching wood-tone base. Adjust the height for working on a laptop, reading or dining beside the sofa.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">Height adjustable</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=117#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -667,9 +659,9 @@
                                 <h3>Height-Adjustable Side Table with Cup Holder</h3>
                                 
                                 <p class="pp-card-desc">A height-adjustable rectangular side table with a recessed cup holder built into the tabletop, keeping drinks secure next to the sofa.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">Height adjustable</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=118#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -683,9 +675,9 @@
                                 <h3>C-Shaped Over-Sofa Side Table</h3>
                                 
                                 <p class="pp-card-desc">A C-shaped side table with a white frame whose base slides under the sofa, bringing the rounded tabletop over your lap for a laptop, tablet or coffee.</p>
-                                <div class="product-features"><span class="feature">Colors: Walnut / Natural Wood</span><span class="feature">C-shaped frame</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--walnut" title="Walnut" aria-label="Walnut"></span><span class="pp-swatch pp-swatch--natural" title="Natural Wood" aria-label="Natural Wood"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=119#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -694,7 +686,7 @@
                     </section>
                     <section class="pp-section" id="carts" data-category="carts" aria-labelledby="h-carts">
                         <div class="pp-section-head">
-                            <h2 id="h-carts"><span data-text="catalog.carts">Mobile Storage Carts</span> <span class="catalog-tab-count">3</span></h2>
+                            <h2 id="h-carts" data-text="catalog.carts">Mobile Storage Carts</h2>
                             <p data-text="catalog.catDesc.carts">Rolling carts with drawers, trays and shelves to keep supplies close at hand.</p>
                         </div>
                         <div class="pp-grid">
@@ -707,9 +699,9 @@
                                 <h3>Mobile File Cart with Two Drawers</h3>
                                 
                                 <p class="pp-card-desc">A rolling office cart with a divided organizer tray on top, an open shelf and two drawers, on smooth casters. Fits beside or under a desk to keep files and supplies close.</p>
-                                <div class="product-features"><span class="feature">Colors: Charcoal / Sage Green / White</span><span class="feature">Two drawers</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--charcoal" title="Charcoal" aria-label="Charcoal"></span><span class="pp-swatch pp-swatch--sage" title="Sage Green" aria-label="Sage Green"></span><span class="pp-swatch pp-swatch--white" title="White" aria-label="White"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=112#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -723,9 +715,9 @@
                                 <h3>Open Three-Tier Mobile Cart</h3>
                                 
                                 <p class="pp-card-desc">An open rolling cart with a divided organizer tray, a middle shelf and a deep lower bin, on casters. Also shown in a double-width version for larger storage needs.</p>
-                                <div class="product-features"><span class="feature">Colors: Charcoal / Sage Green / White</span><span class="feature">Three open tiers</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--charcoal" title="Charcoal" aria-label="Charcoal"></span><span class="pp-swatch pp-swatch--sage" title="Sage Green" aria-label="Sage Green"></span><span class="pp-swatch pp-swatch--white" title="White" aria-label="White"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=113#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -739,9 +731,9 @@
                                 <h3>Mobile Side Cart with Wooden Handle</h3>
                                 
                                 <p class="pp-card-desc">A compact rolling side cart with open shelves, a side pocket for magazines and a wooden handle for easy moving. Works as a desk-side storage unit in the office or a side table at home.</p>
-                                <div class="product-features"><span class="feature">Colors: Charcoal / Sage Green / White</span><span class="feature">Wooden handle</span></div>
+                                <div class="pp-swatches"><span class="pp-swatch pp-swatch--charcoal" title="Charcoal" aria-label="Charcoal"></span><span class="pp-swatch pp-swatch--sage" title="Sage Green" aria-label="Sage Green"></span><span class="pp-swatch pp-swatch--white" title="White" aria-label="White"></span></div>
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=114#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -750,7 +742,7 @@
                     </section>
                     <section class="pp-section" id="storage" data-category="storage" aria-labelledby="h-storage">
                         <div class="pp-section-head">
-                            <h2 id="h-storage"><span data-text="catalog.storage">Storage Cabinets</span> <span class="catalog-tab-count">5</span></h2>
+                            <h2 id="h-storage" data-text="catalog.storage">Storage Cabinets</h2>
                             <p data-text="catalog.catDesc.storage">Filing cabinets, under-desk drawers, wall cabinets and file racks.</p>
                         </div>
                         <div class="pp-grid">
@@ -763,9 +755,9 @@
                                 <h3>Metal two-drawer filing cabinet</h3>
                                 <span class="product-code">PAA07021</span>
                                 <p class="pp-card-desc">This filing cabinet focuses on minimalist design and practicality, combining a sturdy steel frame with a streamlined rounded appearance to bring a modern feel to the office. It uses a two-drawer configuration; the upper drawer is suited for stationery and small items, while the lower drawer can hold standard file sizes such as A4, F4, Letter, etc., making categorization and storage easy. The drawers are equipped with a security lock to protect confidential information from leakage. The exterior features Morandi green and white in two colors, calm yet energetic, blending naturally into various workspaces. Whether used under a personal desk, or paired with filing cabinets and metal cabinets for flexible storage, it meets the needs of efficiency, tidiness, and safety.</p>
-                                <div class="product-features"><span class="feature">stylish and aesthetically pleasing</span><span class="feature">double-pull design</span></div>
+                                
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=33#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -779,9 +771,9 @@
                                 <h3>Freestanding two-drawer under-desk storage cabinet</h3>
                                 <span class="product-code">PAA07025</span>
                                 <p class="pp-card-desc">A floor-standing under-desk storage cabinet with a minimalist and sleek design and a calm Morandi green appearance provides an efficient storage solution for office and home working environments. Made entirely of metal, it is sturdy and durable, scratch- and wear-resistant, and remains like-new after long-term use. Available in two- or three-drawer configurations to organize documents, stationery, and personal items, with built-in locks to ensure the security of important data. Smooth drawer slides enable effortless access, and a bottom sturdy design makes it suitable for direct-floor use and does not occupy desk space. Whether paired with a desk or placed in a corner on its own, it enhances space neatness and professionalism. This storage cabinet combines practical function with modern aesthetics and is an ideal choice for creating a high-efficiency office environment.</p>
-                                <div class="product-features"><span class="feature">metal enclosure</span><span class="feature">dual-pull structure</span></div>
+                                
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=36#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -795,9 +787,9 @@
                                 <h3>Under-desk three-drawer floor-standing storage cabinet</h3>
                                 <span class="product-code">PAA07017</span>
                                 <p class="pp-card-desc">A floor-standing under-desk storage cabinet with a minimalist, sleek design and a calm Morandi green appearance provides an efficient storage solution for office and home work environments. Made entirely of metal, it is sturdy and durable, resistant to scratches and wear, and remains like-new after long-term use. The two- or three-drawer design allows organizing documents, stationery, and personal items, and comes with a lock to ensure the security of important data. Smooth drawer slides ensure effortless operation, and the bottom is sturdy for direct floor-standing use, not occupying desk space. Whether paired with a desk or placed in a corner by itself, it enhances space tidiness and professional impression. This storage cabinet combines practicality with modern aesthetics and is an ideal choice for creating an efficient office environment.</p>
-                                <div class="product-features"><span class="feature">sturdy and durable</span><span class="feature">minimalist design</span></div>
+                                
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=25#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -811,9 +803,9 @@
                                 <h3>Multifunctional modular wall-mounted cabinet with two doors and three drawers</h3>
                                 <span class="product-code">PAA04012</span>
                                 <p class="pp-card-desc">Multifunction wall-mount modular cabinet, featuring minimalist wood grain and calm Morandi green doors, presenting a fresh and natural aesthetic. The cabinet body can be freely configured as drawers or door panels as needed, flexibly meeting storage needs for documents, teaching aids, or daily items. The upper open space stores commonly used items for easy access; the lower sealed design effectively keeps things tidy and prevents visual clutter. Designed especially for campuses, classrooms, and public spaces, the cabinet has wall-m mounting capability to securely fix to the wall, preventing tipping or unauthorized movement, while still remaining easy to move for safety. The metal support frame uses hidden screws, with a simple and durable structure suitable for long-term high-frequency use. Whether in school, office, or home, this cabinet provides efficient storage and safety protection, keeping spaces neat and orderly.</p>
-                                <div class="product-features"><span class="feature">free combination</span><span class="feature">Security lock wall</span></div>
+                                
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=20#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -827,9 +819,9 @@
                                 <h3>Hanging file rack</h3>
                                 <span class="product-code">PAA09019</span>
                                 <p class="pp-card-desc">A hanging file rack adopts a simple and practical structural design, providing flexible file storage solutions. Made of sturdy metal material with a solid supporting frame, it can hold multiple hanging file clips, ensuring clear categorization and easy access. This file rack can be placed independently on a desktop or on the floor, and can also be flexibly positioned inside a file cabinet or metal cabinet in combination, making the office space neater and more organized. Whether in a school, an office, or a personal study, it can easily adapt to different needs. The open hanging design allows files to be visible at a glance, reducing search time and improving work efficiency. This file rack combines durability and versatility, making it an ideal choice for efficient storage.</p>
-                                <div class="product-features"><span class="feature">Efficient organization</span><span class="feature">ordered classification</span></div>
+                                
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=27#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -838,7 +830,7 @@
                     </section>
                     <section class="pp-section" id="education" data-category="education" aria-labelledby="h-education">
                         <div class="pp-section-head">
-                            <h2 id="h-education"><span data-text="catalog.education">School Furniture</span> <span class="catalog-tab-count">3</span></h2>
+                            <h2 id="h-education" data-text="catalog.education">School Furniture</h2>
                             <p data-text="catalog.catDesc.education">Student desks, chairs and modular tables for classrooms and training rooms.</p>
                         </div>
                         <div class="pp-grid">
@@ -851,9 +843,9 @@
                                 <h3>Multifunctional Modular Table</h3>
                                 <span class="product-code">PAA02018</span>
                                 <p class="pp-card-desc">A multifunctional modular desk built with a flexible design concept, designed for modern classrooms and learning spaces. The tabletop features a special curved shape, can be freely connected; when used alone it&#x27;s compact and space-saving, when assembled it can form small group learning or large discussion tables, meeting different teaching and collaborative needs. The legs are height-adjustable and equipped with smooth, mobile casters, making it easy for students or teachers to move quickly and reconfigure the table layout, enabling instant classroom arrangement changes. The desk body is sturdy and durable, surface scratch-resistant and easy to clean, maintenance is simple and time-saving. This modular desk not only enhances flexibility and interactivity in the learning environment but also helps establish diverse teaching modes, making it ideal for campuses, training centers, and collaborative spaces.</p>
-                                <div class="product-features"><span class="feature">Flexible joining</span><span class="feature">Learn as you wish</span></div>
+                                
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=26#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -867,9 +859,9 @@
                                 <h3>Campus learning chair - Model A</h3>
                                 <span class="product-code">PAA01014</span>
                                 <p class="pp-card-desc">Campus study chair designed with ergonomics at its core, built for long hours of seated learning environments. The backrest has a streamlined shape that fits the spine curve, with a reinforced support structure at the rear to provide good support and help students maintain correct posture. The seat surface is made of one-piece molded plastic, sturdy, durable and easy to clean, with rounded edge design for safety. There is a handle hole at the top of the backrest for easy carrying and stacking storage, enhancing space flexibility. The chair legs are metal tube structure with non-slip feet, ensuring stability and durability, suitable for campus classrooms, libraries, and multi-functional teaching spaces. This learning chair not only combines comfort and durability but also shows a simple and neat modern style, an ideal choice for learning spaces that balance beauty and practicality.</p>
-                                <div class="product-features"><span class="feature">Ergonomics</span><span class="feature">For campus use only.</span></div>
+                                
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=22#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -883,9 +875,9 @@
                                 <h3>Campus study chair - Model B</h3>
                                 <span class="product-code">PAA01024</span>
                                 <p class="pp-card-desc">Campus learning chair is designed with ergonomics at its core, crafted for long-duration seated learning environments. The backrest&#x27;s streamlined shape fits the spine&#x27;s curve, with reinforced support on the rear to provide good support and help students maintain correct posture. The seat is made of one-piece molded plastic, sturdy, durable, easy to clean, with rounded edge design for safety. The top of the backrest has a carrying hole for easy transport and stacking storage, improving space flexibility. The chair legs are metal tube structures with anti-slip feet, ensuring stability and durability, suitable for school classrooms, libraries, and multi-functional teaching spaces. This learning chair not only combines comfort and durability but also presents a clean and modern style, the ideal choice for a learning space that balances aesthetics and practicality.</p>
-                                <div class="product-features"><span class="feature">ergonomics</span><span class="feature">omni wheel</span></div>
+                                
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=35#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -894,7 +886,7 @@
                     </section>
                     <section class="pp-section" id="whiteboards" data-category="whiteboards" aria-labelledby="h-whiteboards">
                         <div class="pp-section-head">
-                            <h2 id="h-whiteboards"><span data-text="catalog.whiteboards">Whiteboards</span> <span class="catalog-tab-count">2</span></h2>
+                            <h2 id="h-whiteboards" data-text="catalog.whiteboards">Whiteboards</h2>
                             <p data-text="catalog.catDesc.whiteboards">Mobile and double-sided whiteboards for classrooms and meeting rooms.</p>
                         </div>
                         <div class="pp-grid">
@@ -907,9 +899,9 @@
                                 <h3>Rotating double-sided whiteboard</h3>
                                 <span class="product-code">PAA06016</span>
                                 <p class="pp-card-desc">Rotating double-sided whiteboard combines minimalist design with high-performance features, designed for teaching, meetings, and team brainstorming. This whiteboard features a flip capability; both sides are writable, allowing users to quickly switch layouts and improve communication efficiency. The board surface uses high-quality baked enamel, writing is smooth and easy to wipe clean without leaving marks. The sturdy metal frame comes with four flexible casters for easy mobility, and can also be fixed in place as needed to ensure stability and safety. No height adjustment required, suitable for most classrooms and office environments, making use more intuitive and effortless. Whether for class key point summaries, meeting presentations, or brainstorming idea recording, it is the best high-performance helper to make your ideas clear and presented cleanly.</p>
-                                <div class="product-features"><span class="feature">Dual-sided switch</span><span class="feature">Convenience of mobility</span></div>
+                                
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=24#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -923,9 +915,9 @@
                                 <h3>Adjustable-height mobile whiteboard</h3>
                                 <span class="product-code">PAA06015</span>
                                 <p class="pp-card-desc">This height-adjustable rolling whiteboard is designed for diverse teaching and meeting needs, combining adjustable height with a sturdy structure, allowing users to flexibly adjust according to occasion and needs. The whiteboard surface features a high-quality scratch-resistant coating, smooth writing, easy erasing, ensuring it remains clear and tidy after long-term use. The sturdy metal frame with a stable base, equipped with swivel casters and brakes, facilitates movement and fixing, enhancing usability. The height-adjustable design is particularly suitable for users of different heights; whether for teacher lecturing, student presentations, or meeting presentations, it can be easily handled. Its simple and neat appearance can blend perfectly with various spaces, whether in classrooms, offices, or training centers, each complementing the other. This is not just a whiteboard, but a professional tool to enhance interaction and efficiency.</p>
-                                <div class="product-features"><span class="feature">Height adjustable</span><span class="feature">Sturdy and durable</span></div>
+                                
                                 <div class="pp-card-actions">
-                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><i class="fas fa-images" aria-hidden="true"></i> <span data-text="catalog.viewPhotos">View photos</span></button>
+                                    <button type="button" class="pp-btn pp-btn--ghost" data-action="photos"><span data-text="catalog.viewPhotos">View photos</span></button>
                                     <a class="pp-btn pp-btn--primary" href="../?product=23#quote-form"><span data-text="catalog.requestQuote">Request a quote</span></a>
                                 </div>
                             </div>
@@ -1089,9 +1081,9 @@ window.toppVnConfig = {
 };
     </script>
     <script src="../swiper-bundle.min.js"></script>
-    <script src="../languages.js"></script>
-    <script src="../products-data.js"></script>
-    <script src="../offline.js"></script>
-    <script src="../script.js"></script>
+    <script src="../languages.js?v=20261226b"></script>
+    <script src="../products-data.js?v=20261226b"></script>
+    <script src="../offline.js?v=20261226b"></script>
+    <script src="../script.js?v=20261226b"></script>
 </body>
 </html>

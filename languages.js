@@ -3489,11 +3489,11 @@ if (typeof window !== 'undefined') {
             "viewAll": "View all products",
             "viewCategory": "View products",
             "pageTitle": "Find office and school furniture by category",
-            "pageIntro": "Browse our furniture by category. We are an OEM/ODM manufacturer, so we can also build to your own drawings, sizes and colors.",
+            "pageIntro": "Choose a category, or search by name, color or feature. We are an OEM/ODM manufacturer, so we can also build to your own drawings.",
             "breadcrumbHome": "Home",
             "categoryLabel": "Product category",
             "searchLabel": "Search products",
-            "searchPlaceholder": "Search by product name…",
+            "searchPlaceholder": "e.g. drawer, walnut, height-adjustable",
             "viewPhotos": "View photos",
             "requestQuote": "Request a quote",
             "noResults": "No products match your search.",
@@ -3507,7 +3507,15 @@ if (typeof window !== 'undefined') {
                 "storage": "Filing cabinets, under-desk drawers, wall cabinets and file racks.",
                 "education": "Student desks, chairs and modular tables for classrooms and training rooms.",
                 "whiteboards": "Mobile and double-sided whiteboards for classrooms and meeting rooms."
-            }
+            },
+            "colorNames": {
+                "walnut": "Walnut",
+                "natural": "Natural Wood",
+                "charcoal": "Charcoal",
+                "sage": "Sage Green",
+                "white": "White"
+            },
+            "eyebrow": "Products"
         },
         "fr": {
             "title": "Catalogue de produits",
@@ -3531,11 +3539,11 @@ if (typeof window !== 'undefined') {
             "viewAll": "Voir tous les produits",
             "viewCategory": "Voir les produits",
             "pageTitle": "Trouvez du mobilier de bureau et scolaire par catégorie",
-            "pageIntro": "Parcourez notre mobilier par catégorie. En tant que fabricant OEM/ODM, nous pouvons aussi fabriquer selon vos plans, dimensions et couleurs.",
+            "pageIntro": "Choisissez une catégorie ou recherchez par nom, couleur ou fonction. En tant que fabricant OEM/ODM, nous pouvons aussi fabriquer selon vos plans.",
             "breadcrumbHome": "Accueil",
             "categoryLabel": "Catégorie de produits",
             "searchLabel": "Rechercher des produits",
-            "searchPlaceholder": "Rechercher par nom de produit…",
+            "searchPlaceholder": "ex. tiroir, noyer, réglable en hauteur",
             "viewPhotos": "Voir les photos",
             "requestQuote": "Demander un devis",
             "noResults": "Aucun produit ne correspond à votre recherche.",
@@ -3549,7 +3557,15 @@ if (typeof window !== 'undefined') {
                 "storage": "Armoires de classement, caissons, armoires murales et porte-dossiers.",
                 "education": "Bureaux, chaises et tables modulaires pour salles de classe et de formation.",
                 "whiteboards": "Tableaux blancs mobiles et double face pour salles de classe et de réunion."
-            }
+            },
+            "colorNames": {
+                "walnut": "Noyer",
+                "natural": "Bois naturel",
+                "charcoal": "Anthracite",
+                "sage": "Vert sauge",
+                "white": "Blanc"
+            },
+            "eyebrow": "Produits"
         },
         "es": {
             "title": "Catálogo de productos",
@@ -3573,11 +3589,11 @@ if (typeof window !== 'undefined') {
             "viewAll": "Ver todos los productos",
             "viewCategory": "Ver productos",
             "pageTitle": "Encuentre mobiliario de oficina y escolar por categoría",
-            "pageIntro": "Explore nuestro mobiliario por categoría. Como fabricante OEM/ODM, también podemos fabricar según sus planos, medidas y colores.",
+            "pageIntro": "Elija una categoría o busque por nombre, color o función. Como fabricante OEM/ODM, también fabricamos según sus planos.",
             "breadcrumbHome": "Inicio",
             "categoryLabel": "Categoría de producto",
             "searchLabel": "Buscar productos",
-            "searchPlaceholder": "Buscar por nombre de producto…",
+            "searchPlaceholder": "p. ej. cajón, nogal, regulable en altura",
             "viewPhotos": "Ver fotos",
             "requestQuote": "Solicitar cotización",
             "noResults": "Ningún producto coincide con su búsqueda.",
@@ -3591,7 +3607,15 @@ if (typeof window !== 'undefined') {
                 "storage": "Archivadores, cajoneras bajo escritorio, armarios de pared y organizadores de archivos.",
                 "education": "Pupitres, sillas y mesas modulares para aulas y salas de formación.",
                 "whiteboards": "Pizarras blancas móviles y de doble cara para aulas y salas de reuniones."
-            }
+            },
+            "colorNames": {
+                "walnut": "Nogal",
+                "natural": "Madera natural",
+                "charcoal": "Carbón",
+                "sage": "Verde salvia",
+                "white": "Blanco"
+            },
+            "eyebrow": "Productos"
         },
         "vi": {
             "title": "Danh mục sản phẩm",
@@ -3615,11 +3639,11 @@ if (typeof window !== 'undefined') {
             "viewAll": "Xem tất cả sản phẩm",
             "viewCategory": "Xem sản phẩm",
             "pageTitle": "Tìm nội thất văn phòng và trường học theo danh mục",
-            "pageIntro": "Xem nội thất của chúng tôi theo danh mục. Là nhà sản xuất OEM/ODM, chúng tôi cũng có thể sản xuất theo bản vẽ, kích thước và màu sắc của bạn.",
+            "pageIntro": "Chọn danh mục hoặc tìm theo tên, màu sắc, tính năng. Là nhà sản xuất OEM/ODM, chúng tôi cũng sản xuất theo bản vẽ của bạn.",
             "breadcrumbHome": "Trang chủ",
             "categoryLabel": "Danh mục sản phẩm",
             "searchLabel": "Tìm sản phẩm",
-            "searchPlaceholder": "Tìm theo tên sản phẩm…",
+            "searchPlaceholder": "VD: ngăn kéo, óc chó, nâng hạ",
             "viewPhotos": "Xem ảnh",
             "requestQuote": "Yêu cầu báo giá",
             "noResults": "Không có sản phẩm phù hợp.",
@@ -3633,7 +3657,15 @@ if (typeof window !== 'undefined') {
                 "storage": "Tủ hồ sơ, hộc kéo dưới bàn, tủ treo tường và giá hồ sơ.",
                 "education": "Bàn ghế học sinh và bàn mô-đun cho lớp học và phòng đào tạo.",
                 "whiteboards": "Bảng trắng di động và hai mặt cho lớp học và phòng họp."
-            }
+            },
+            "colorNames": {
+                "walnut": "Màu óc chó",
+                "natural": "Màu gỗ tự nhiên",
+                "charcoal": "Xám than",
+                "sage": "Xanh lá xô thơm",
+                "white": "Trắng"
+            },
+            "eyebrow": "Sản phẩm"
         },
         "th": {
             "title": "แคตตาล็อกสินค้า",
@@ -3657,11 +3689,11 @@ if (typeof window !== 'undefined') {
             "viewAll": "ดูสินค้าทั้งหมด",
             "viewCategory": "ดูสินค้า",
             "pageTitle": "ค้นหาเฟอร์นิเจอร์สำนักงานและโรงเรียนตามหมวดหมู่",
-            "pageIntro": "เลือกดูเฟอร์นิเจอร์ของเราตามหมวดหมู่ เราเป็นผู้ผลิต OEM/ODM จึงผลิตตามแบบ ขนาด และสีของคุณได้",
+            "pageIntro": "เลือกหมวดหมู่ หรือค้นหาจากชื่อ สี หรือฟังก์ชัน เราเป็นผู้ผลิต OEM/ODM จึงผลิตตามแบบของคุณได้",
             "breadcrumbHome": "หน้าแรก",
             "categoryLabel": "หมวดหมู่สินค้า",
             "searchLabel": "ค้นหาสินค้า",
-            "searchPlaceholder": "ค้นหาตามชื่อสินค้า…",
+            "searchPlaceholder": "เช่น ลิ้นชัก วอลนัท ปรับความสูง",
             "viewPhotos": "ดูรูป",
             "requestQuote": "ขอใบเสนอราคา",
             "noResults": "ไม่พบสินค้าที่ตรงกับการค้นหา",
@@ -3675,7 +3707,15 @@ if (typeof window !== 'undefined') {
                 "storage": "ตู้เอกสาร ตู้ลิ้นชักใต้โต๊ะ ตู้แขวนผนัง และชั้นแขวนแฟ้ม",
                 "education": "โต๊ะ เก้าอี้นักเรียน และโต๊ะโมดูลาร์ สำหรับห้องเรียนและห้องฝึกอบรม",
                 "whiteboards": "ไวท์บอร์ดแบบเคลื่อนที่และสองหน้า สำหรับห้องเรียนและห้องประชุม"
-            }
+            },
+            "colorNames": {
+                "walnut": "สีวอลนัท",
+                "natural": "สีไม้ธรรมชาติ",
+                "charcoal": "สีชาร์โคล",
+                "sage": "สีเขียวเสจ",
+                "white": "สีขาว"
+            },
+            "eyebrow": "สินค้า"
         },
         "ja": {
             "title": "製品カタログ",
@@ -3699,11 +3739,11 @@ if (typeof window !== 'undefined') {
             "viewAll": "すべての製品を見る",
             "viewCategory": "製品を見る",
             "pageTitle": "カテゴリーからオフィス・学校用家具を探す",
-            "pageIntro": "カテゴリー別に家具をご覧いただけます。OEM/ODMメーカーとして、図面・サイズ・カラーに合わせた製造も可能です。",
+            "pageIntro": "カテゴリーを選ぶか、名前・カラー・機能で検索してください。OEM/ODMメーカーとして、図面に合わせた製造も可能です。",
             "breadcrumbHome": "ホーム",
             "categoryLabel": "製品カテゴリー",
             "searchLabel": "製品を検索",
-            "searchPlaceholder": "製品名で検索…",
+            "searchPlaceholder": "例：引出し、ウォールナット、昇降",
             "viewPhotos": "写真を見る",
             "requestQuote": "見積りを依頼",
             "noResults": "該当する製品がありません。",
@@ -3717,7 +3757,15 @@ if (typeof window !== 'undefined') {
                 "storage": "ファイルキャビネット、デスク下引出し、壁掛けキャビネット、ファイルラック。",
                 "education": "教室や研修室向けの学習机・椅子・モジュールテーブル。",
                 "whiteboards": "教室や会議室向けの移動式・両面ホワイトボード。"
-            }
+            },
+            "colorNames": {
+                "walnut": "ウォールナット",
+                "natural": "ナチュラルウッド",
+                "charcoal": "チャコール",
+                "sage": "セージグリーン",
+                "white": "ホワイト"
+            },
+            "eyebrow": "製品"
         },
         "ko": {
             "title": "제품 카탈로그",
@@ -3741,11 +3789,11 @@ if (typeof window !== 'undefined') {
             "viewAll": "전체 제품 보기",
             "viewCategory": "제품 보기",
             "pageTitle": "카테고리별 사무용·학교 가구 찾기",
-            "pageIntro": "카테고리별로 가구를 살펴보세요. OEM/ODM 제조사로서 도면, 크기, 색상에 맞춘 제작도 가능합니다.",
+            "pageIntro": "카테고리를 선택하거나 이름, 색상, 기능으로 검색하세요. OEM/ODM 제조사로서 도면에 맞춘 제작도 가능합니다.",
             "breadcrumbHome": "홈",
             "categoryLabel": "제품 카테고리",
             "searchLabel": "제품 검색",
-            "searchPlaceholder": "제품명으로 검색…",
+            "searchPlaceholder": "예: 서랍, 월넛, 높이 조절",
             "viewPhotos": "사진 보기",
             "requestQuote": "견적 요청",
             "noResults": "검색과 일치하는 제품이 없습니다.",
@@ -3759,7 +3807,15 @@ if (typeof window !== 'undefined') {
                 "storage": "파일 캐비닛, 책상 하부 서랍장, 벽걸이 수납장, 파일 랙.",
                 "education": "교실과 교육실을 위한 학생용 책상, 의자, 모듈 테이블.",
                 "whiteboards": "교실과 회의실을 위한 이동식 및 양면 화이트보드."
-            }
+            },
+            "colorNames": {
+                "walnut": "월넛",
+                "natural": "내추럴 우드",
+                "charcoal": "차콜",
+                "sage": "세이지 그린",
+                "white": "화이트"
+            },
+            "eyebrow": "제품"
         },
         "zh-CN": {
             "title": "产品目录",
@@ -3783,11 +3839,11 @@ if (typeof window !== 'undefined') {
             "viewAll": "查看全部产品",
             "viewCategory": "查看产品",
             "pageTitle": "按分类查找办公与学校家具",
-            "pageIntro": "按分类浏览我们的家具。我们是 OEM/ODM 制造商，也可以依照您的图纸、尺寸与颜色生产。",
+            "pageIntro": "选择产品类别，或用名称、颜色、功能搜索。我们是 OEM/ODM 工厂，也可以依您的图纸生产。",
             "breadcrumbHome": "首页",
             "categoryLabel": "产品分类",
             "searchLabel": "搜索产品",
-            "searchPlaceholder": "输入产品名称搜索…",
+            "searchPlaceholder": "例如：抽屉、胡桃木、升降",
             "viewPhotos": "查看照片",
             "requestQuote": "询价",
             "noResults": "没有符合搜索条件的产品。",
@@ -3801,7 +3857,15 @@ if (typeof window !== 'undefined') {
                 "storage": "文件柜、桌下抽屉柜、壁挂柜与吊挂文件架。",
                 "education": "教室与培训室用的课桌、椅子与模块桌。",
                 "whiteboards": "教室与会议室用的移动式与双面白板。"
-            }
+            },
+            "colorNames": {
+                "walnut": "胡桃木色",
+                "natural": "原木色",
+                "charcoal": "炭黑",
+                "sage": "鼠尾草绿",
+                "white": "白色"
+            },
+            "eyebrow": "产品"
         },
         "zh-TW": {
             "title": "產品目錄",
@@ -3825,11 +3889,11 @@ if (typeof window !== 'undefined') {
             "viewAll": "查看全部產品",
             "viewCategory": "查看產品",
             "pageTitle": "依分類查找辦公與學校家具",
-            "pageIntro": "依分類瀏覽我們的家具。我們是 OEM/ODM 製造商，也可以依照您的圖面、尺寸與顏色生產。",
+            "pageIntro": "選擇產品類別，或用名稱、顏色、功能搜尋。我們是 OEM/ODM 工廠，也可以依您的圖面生產。",
             "breadcrumbHome": "首頁",
             "categoryLabel": "產品分類",
             "searchLabel": "搜尋產品",
-            "searchPlaceholder": "輸入產品名稱搜尋…",
+            "searchPlaceholder": "例如：抽屜、胡桃木、升降",
             "viewPhotos": "看照片",
             "requestQuote": "詢價",
             "noResults": "沒有符合搜尋條件的產品。",
@@ -3843,7 +3907,15 @@ if (typeof window !== 'undefined') {
                 "storage": "文件櫃、桌下抽屜櫃、壁掛櫃與吊掛文件架。",
                 "education": "教室與培訓室用的課桌、椅子與模組桌。",
                 "whiteboards": "教室與會議室用的移動式與雙面白板。"
-            }
+            },
+            "colorNames": {
+                "walnut": "胡桃木色",
+                "natural": "原木色",
+                "charcoal": "炭黑",
+                "sage": "鼠尾草綠",
+                "white": "白色"
+            },
+            "eyebrow": "產品"
         }
     };
     Object.keys(catalog).forEach(function (lang) {
