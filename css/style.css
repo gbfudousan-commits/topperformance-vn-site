@@ -3467,3 +3467,185 @@ html.lightbox-scroll-lock body {
         min-height: 200px;
     }
 }
+
+/* ==================== Product Catalog（產品目錄：分類選單 + 清單） ==================== */
+.catalog-intro {
+    color: var(--text-secondary);
+    margin: 0 0 var(--spacing-lg);
+}
+.catalog-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+    margin: 0 0 var(--spacing-md);
+}
+.catalog-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    border: 1px solid var(--border-default);
+    background: var(--bg-elevated);
+    color: var(--text-secondary);
+    border-radius: var(--radius-full);
+    padding: 0.55rem 1.1rem;
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: var(--transition-theme), border-color var(--transition-fast);
+}
+.catalog-tab:hover {
+    border-color: var(--accent-color);
+    color: var(--text-primary);
+}
+.catalog-tab:focus-visible,
+.catalog-card:focus-visible,
+.catalog-more-btn:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+.catalog-tab-count {
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1;
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--radius-full);
+    background: var(--bg-light);
+    color: var(--text-secondary);
+}
+.catalog-tab.active {
+    background: var(--color-slate-900);
+    color: var(--text-inverse);
+    border-color: transparent;
+    box-shadow: var(--shadow-sm);
+}
+.catalog-tab.active .catalog-tab-count {
+    background: var(--accent-color);
+    color: #fff;
+}
+[data-theme="dark"] .catalog-tab.active {
+    background: var(--accent-color);
+    color: var(--text-inverse);
+}
+[data-theme="dark"] .catalog-tab.active .catalog-tab-count {
+    background: rgba(0, 0, 0, 0.25);
+}
+.catalog-status {
+    color: var(--text-tertiary);
+    font-size: var(--font-size-sm);
+    margin: 0 0 var(--spacing-lg);
+}
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--spacing-xl);
+}
+.catalog-card {
+    cursor: pointer;
+    text-align: left;
+}
+.catalog-card.is-hidden {
+    display: none;
+}
+.catalog-card .product-image {
+    height: auto;
+    aspect-ratio: 4 / 3;
+    background: #fff;
+}
+.catalog-card:hover .product-image img {
+    transform: scale(1.05);
+}
+.catalog-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--accent-color);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    padding: 0.3rem 0.65rem;
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-sm);
+}
+.catalog-card .product-content {
+    padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    flex: 1;
+}
+.catalog-card-category {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent-color);
+}
+.catalog-card .product-content h3 {
+    margin: 0 0 var(--spacing-sm);
+}
+.catalog-card .product-features {
+    margin-bottom: var(--spacing-sm);
+}
+.catalog-card .product-code {
+    align-self: flex-start;
+    margin-top: auto;
+    margin-bottom: 0;
+}
+.catalog-more {
+    display: flex;
+    justify-content: center;
+    margin: var(--spacing-xl) 0 var(--spacing-3xl);
+}
+.catalog-more[hidden] {
+    display: none;
+}
+.catalog-more-btn {
+    min-height: 44px;
+    padding: 0.7rem 1.6rem;
+    border-radius: var(--radius-full);
+    border: 2px solid var(--accent-color);
+    background: transparent;
+    color: var(--accent-color);
+    font-weight: 600;
+    font-family: inherit;
+    font-size: var(--font-size-base, 1rem);
+    cursor: pointer;
+    transition: background var(--transition-fast), color var(--transition-fast);
+}
+.catalog-more-btn:hover {
+    background: var(--accent-color);
+    color: #fff;
+}
+@media (max-width: 1024px) {
+    .catalog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--spacing-lg);
+    }
+}
+@media (max-width: 640px) {
+    .catalog-tab {
+        padding: 0.45rem 0.85rem;
+    }
+    .catalog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--spacing-md);
+    }
+    .catalog-card .product-content {
+        padding: var(--spacing-md);
+    }
+    .catalog-card .product-content h3 {
+        font-size: 0.95rem;
+    }
+    .catalog-card .product-features {
+        display: none;
+    }
+    .catalog-badge {
+        top: 8px;
+        left: 8px;
+        font-size: 0.6875rem;
+        padding: 0.2rem 0.5rem;
+    }
+}
