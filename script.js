@@ -526,14 +526,38 @@ function renderCategoryCards() {
 let productsPageBound = false;
 let productsCategory = 'all';
 
-function productSwatches(product) {
+// 顏色圓點：可以點，點了照片會換成該顏色
+function productColorPhotos(product, color) {
+    const photos = product.photos || [];
+    if (!color) return photos;
+    const matched = photos.filter(p => !p.color || p.color === color);
+    return matched.length ? matched : photos;
+}
+
+function productDefaultColor(product) {
+    const colors = product.colors || [];
+    if (!colors.length) return '';
+    const cover = (product.photos || []).find(p => p.is_cover) || (product.photos || [])[0];
+    return (cover && cover.color && colors.includes(cover.color)) ? cover.color : colors[0];
+}
+
+function productSwatches(product, activeColor) {
     const colors = product.colors || [];
     if (!colors.length) return '';
     const dots = colors.map(c => {
         const name = catalogText('colorNames.' + c, c);
-        return `<span class="pp-swatch pp-swatch--${escapeCatalogHtml(c)}" title="${escapeCatalogHtml(name)}" aria-label="${escapeCatalogHtml(name)}"></span>`;
+        const active = c === activeColor;
+        return `<button type="button" class="pp-swatch pp-swatch--${escapeCatalogHtml(c)}${active ? ' is-active' : ''}" data-color="${escapeCatalogHtml(c)}" title="${escapeCatalogHtml(name)}" aria-label="${escapeCatalogHtml(name)}" aria-pressed="${active ? 'true' : 'false'}"></button>`;
     }).join('');
-    return `<div class="pp-swatches">${dots}</div>`;
+    return `<div class="pp-swatches" role="group">${dots}</div>`;
+}
+
+function setSwatchActive(container, color) {
+    container.querySelectorAll('.pp-swatch').forEach(btn => {
+        const active = btn.getAttribute('data-color') === color;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
 }
 
 function createProductsPageCard(product) {
@@ -541,6 +565,7 @@ function createProductsPageCard(product) {
     card.className = 'pp-card';
     card.id = 'p-' + product.id;
     card.setAttribute('data-product-id', product.id);
+    card._color = productDefaultColor(product);
     const viewPhotos = catalogText('viewPhotos', 'View photos');
     const badge = product.is_new
         ? `<span class="catalog-badge">${escapeCatalogHtml(catalogText('newBadge', 'New Design'))}</span>` : '';
@@ -554,7 +579,7 @@ function createProductsPageCard(product) {
             <h3>${escapeCatalogHtml(product.name)}</h3>
             ${code}
             <p class="pp-card-desc">${escapeCatalogHtml(product.description)}</p>
-            ${productSwatches(product)}
+            ${productSwatches(product, card._color)}
             <div class="pp-card-actions">
                 <button type="button" class="pp-btn pp-btn--ghost" data-action="photos">${escapeCatalogHtml(viewPhotos)}</button>
                 <a class="pp-btn pp-btn--primary" href="${escapeCatalogHtml(productQuoteUrl(product))}">${escapeCatalogHtml(catalogText('requestQuote', 'Request a quote'))}</a>
@@ -562,7 +587,17 @@ function createProductsPageCard(product) {
         </div>
     `;
     card.querySelectorAll('[data-action="photos"]').forEach(btn => {
-        btn.addEventListener('click', () => showProductModal(product));
+        btn.addEventListener('click', () => showProductModal(product, card._color));
+    });
+    card.querySelectorAll('.pp-swatch').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const color = btn.getAttribute('data-color');
+            card._color = color;
+            const photo = productColorPhotos(product, color)[0];
+            const img = card.querySelector('.pp-card-image img');
+            if (img && photo) img.src = resolveProductMediaUrl(photo.url);
+            setSwatchActive(card, color);
+        });
     });
     const colorNames = (product.colors || []).map(c => catalogText('colorNames.' + c, c));
     card._searchText = [product.name, product.code, product.description].concat(product.features || [], colorNames)
@@ -699,9 +734,21 @@ async function viewProductDetails(productId) {
 }
 
 // 顯示商品詳情模態框
-function showProductModal(product) {
+function showProductModal(product, color) {
     const modal = document.getElementById('productModal');
     if (!modal) return;
+    const activeColor = (color && (product.colors || []).includes(color)) ? color : productDefaultColor(product);
+    const modalPhotos = productColorPhotos(product, activeColor);
+
+    // 顏色圓點（產品頁）：點了照片換成該顏色
+    const colorsElement = modal.querySelector('[data-product-colors]');
+    if (colorsElement) {
+        colorsElement.innerHTML = productSwatches(product, activeColor);
+        colorsElement.hidden = !(product.colors && product.colors.length);
+        colorsElement.querySelectorAll('.pp-swatch').forEach(btn => {
+            btn.addEventListener('click', () => showProductModal(product, btn.getAttribute('data-color')));
+        });
+    }
     
     // 設置商品標題
     const title = modal.querySelector('[data-product-title]');
@@ -736,7 +783,7 @@ function showProductModal(product) {
     
     // 設置商品照片：桌面用 grid、手機用 Swiper（圓點分頁、無限循環）
     const photosElement = modal.querySelector('[data-product-photos]');
-    if (photosElement && product.photos && product.photos.length > 0) {
+    if (photosElement && modalPhotos.length > 0) {
         if (window._productModalSwiper) {
             window._productModalSwiper.destroy(true, true);
             window._productModalSwiper = null;
@@ -746,7 +793,7 @@ function showProductModal(product) {
         swiperEl.className = 'swiper product-modal-swiper';
         const wrapper = document.createElement('div');
         wrapper.className = 'swiper-wrapper';
-        product.photos.forEach((photo, index) => {
+        modalPhotos.forEach((photo, index) => {
             const slide = document.createElement('div');
             slide.className = 'swiper-slide';
             const item = document.createElement('div');

@@ -3767,12 +3767,20 @@ body.topp-vn-products { overflow-x: clip; overflow-y: visible; }
 }
 .pp-swatches { display: flex; gap: 0.4rem; margin-top: 0.15rem; }
 .pp-swatch {
-    width: 22px;
-    height: 22px;
+    width: 28px;
+    height: 28px;
+    padding: 0;
     border-radius: 50%;
-    border: 2px solid #fff;
+    border: 3px solid #fff;
     box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.25);
+    cursor: pointer;
+    transition: box-shadow var(--transition-fast), transform var(--transition-fast);
 }
+.pp-swatch:hover { transform: scale(1.08); }
+.pp-swatch.is-active { box-shadow: 0 0 0 2px var(--accent-color); }
+.pp-swatch:focus-visible { outline: 2px solid var(--accent-color); outline-offset: 3px; }
+.product-modal-colors .pp-swatches { gap: 0.55rem; }
+.product-modal-colors .pp-swatch { width: 34px; height: 34px; }
 .pp-swatch--walnut { background: #7a4a2b; }
 .pp-swatch--natural { background: #d8b98b; }
 .pp-swatch--charcoal { background: #2e3033; }
