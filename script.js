@@ -97,6 +97,8 @@ function initializeLanguage() {
     const initial = urlLang || savedLang;
     if (initial && isSupportedLanguage(initial)) {
         currentLanguage = initial;
+        // 記住語言，讓首頁和產品頁之間切換時維持同一種語言
+        try { localStorage.setItem('preferredLanguage', initial); } catch (e) {}
     }
     // 同步 <html lang>，利於 SEO 與無障礙，並避免 Safari 排版怪異
     document.documentElement.setAttribute('lang', currentLanguage);
