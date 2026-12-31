@@ -1,11 +1,114 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://topperformance-vn.com/</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/top_performance_front_door.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/hero-banner.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://topperformance-vn.com/products/</loc>
     <lastmod>2026-12-29</lastmod>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/desk-x-frame-executive-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/desk-x-leg-executive-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/desk-l-shaped-pedestal-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/desk-loop-leg-mobile-pedestal-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/desk-loop-leg-open-storage-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/desk-loop-leg-3-drawer-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/desk-loop-leg-drawer-pedestal-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/desk-two-person-workstation-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/desk-v-leg-writing-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/desk-v-leg-pedestal-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/desk-v-leg-l-shaped-storage-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/side-table-pedestal-cross-base-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/side-table-lift-oval-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/side-table-lift-rectangular-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/side-table-lift-cup-holder-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/side-table-c-shaped-sofa-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/cart-mobile-file-2-drawer-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/cart-open-3-tier-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/cart-side-wood-handle-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/storage-mobile-file-shelves-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/storage-mobile-center-drawers-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/storage-mobile-door-drawer-01.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/f_693b6bb6614357.69173008.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/f_68ef07608e0fe2.77360268.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/f_68d10d81d6a352.72259555.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/f_68c1283c99b8f7.59583135.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/f_691a9b2e980461.68631071.jpeg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/f_6941268cd22813.86588281.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/f_68c1302fe678a9.77258152.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/f_68e86cffc09de0.96522628.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/f_68c13bc1583858.33338974.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://topperformance-vn.com/photo/f_68c138ffb8d481.88444279.jpg</image:loc>
+    </image:image>
   </url>
 </urlset>
